@@ -11,7 +11,7 @@
     "hero": {
       "tagline": "Building digital connections, together",
       "title": "Multi-scale digital twins.",
-      "description": "An open, browser-based digital twin platform, deployed your way, customized to your needs, and free of vendor lock-in. Cost-recovery economics. Source available.",
+      "description": "An open-source digital twin platform that runs in the browser. Host it yourself or have us host it, at cost, with no vendor lock-in.",
       "secondaryCta": "Explore the platform",
       "docsButton": "Platform Docs",
       "sourceCodeButton": "GitHub",
@@ -19,7 +19,7 @@
     },
     "metadata": {
       "title": "Collab Digital Twins",
-      "description": "An open, browser-based digital twin platform, deployed your way, customized to your needs, and free of vendor lock-in. Cost-recovery economics. Source available."
+      "description": "An open-source digital twin platform that runs in the browser. Host it yourself or have us host it, at cost, with no vendor lock-in."
     },
     "trustedBy": {
       "heading": "Trusted by"
@@ -34,15 +34,15 @@
       },
       "services": {
         "eyebrow": "Services",
-        "title": "Deployment and support, your way.",
-        "subtitle": "Flexible ways to deploy the platform and hands-on support to operate and extend it."
+        "title": "Deployment and support.",
+        "subtitle": "Ways to deploy the platform, and help to run and extend it."
       }
     },
     "docsHero": {
       "eyebrow": "Documentation",
       "titleAccent": "Explore",
       "title": "the CDT Platform Documentation",
-      "subtitle": "Visit our guides, documentation, and examples to build on the CDT platform.",
+      "subtitle": "Guides, reference, and examples for the CDT platform.",
       "startLabel": "Where would you like to start?",
       "user": {
         "tab": "01 · Use",
@@ -65,7 +65,7 @@
     "faq": {
       "eyebrow": "FAQ",
       "title": "Frequently asked questions",
-      "subtitle": "Straight answers on where your data lives, who can reach it, is it secure and private, and how an open platform keeps you in control.",
+      "subtitle": "Where your data lives, who can access it, and how you keep control of it.",
       "stillQuestions": "Still have a question we haven't answered?",
       "contactCta": "Talk to the team",
       "items": [
@@ -87,7 +87,7 @@
         },
         {
           "question": "Is the platform really open source?",
-          "answer": "Yes. The core is published under the AGPL-3.0 licence, so you can read, audit, self-host, and modify the source. There is no proprietary black box. A separate commercial licence is available for organizations that need different terms, and any revenue funds the non-profit's mission.",
+          "answer": "Yes. The core is published under the AGPL-3.0 licence, so you can read, audit, self-host, and modify the source. A separate commercial licence is available for organizations that need different terms, and that revenue funds the non-profit.",
           "link": {
             "href": "https://github.com/CollabDigitalTwins/core",
             "label": "Browse the source on GitHub"
@@ -95,7 +95,7 @@
         },
         {
           "question": "How do we avoid vendor lock-in?",
-          "answer": "The platform is built on open standards (IFC, GeoJSON, LAS, BCF, and IDS), so you can export your data in bulk and self-host the open-source core at any time. You can even add new tools and viewers through the plugin system without forking the codebase. Your investment stays portable.",
+          "answer": "The platform is built on open standards (IFC, GeoJSON, LAS, BCF, and IDS), so you can export your data in bulk and self-host the open-source core at any time. You can also add tools and viewers through the plugin system without forking the code.",
           "link": {
             "href": "https://docs.collabdt.org/docs/concepts/open-standards",
             "label": "See the open standards we use"
@@ -103,7 +103,7 @@
         },
         {
           "question": "Can we self-host on our own infrastructure?",
-          "answer": "Absolutely. CDT ships as a containerized stack that starts with a single command via Docker or Podman, entirely on-premises or in your own cloud, giving you complete control over data, network, and integrations.",
+          "answer": "Yes. CDT ships as a containerized stack that starts with a single command using Docker or Podman, on-premises or in your own cloud.",
           "link": {
             "href": "https://docs.collabdt.org/docs/deployment/self-hosting",
             "label": "Read the self-hosting guide"
@@ -126,10 +126,10 @@
     "demos": {
       "sectionLabel": "Demos",
       "title": "See the platform in action.",
-      "subtitle": "Short walk-throughs of the platform in action, from the general overview to focused tools built for specific use cases.",
+      "subtitle": "Short videos, from a platform overview to tools for specific use cases.",
       "general": {
         "title": "Platform overview",
-        "body": "A guided tour of the digital twin workspace, bringing BIM, GIS, and open data together in a single browser session, with the tools institutions actually use day-to-day."
+        "body": "A tour of the workspace: BIM, GIS, and open data together in one browser session."
       },
       "viewers": {
         "title": "Platform viewers",
@@ -137,11 +137,11 @@
       },
       "organizational": {
         "title": "BIM + GIS integration",
-        "body": "Building-scale BIM data and infrastructure-scale GIS data load together in a single browser environment, with precise geolocation and support for multiple coordinate systems. Multi-gigabyte portfolios resolve in under two seconds per model, and users can drop geolocated comments and models onto the map to collaborate."
+        "body": "Building-scale BIM data and infrastructure-scale GIS data load together in the browser, with precise geolocation and support for multiple coordinate systems. Multi-gigabyte portfolios load in under two seconds per model. Users can place geolocated comments and models on the map."
       },
       "open-data": {
         "title": "Open data federation",
-        "body": "Federates dozens of open government datasets pulled through standardized APIs with no manual preparation, and users can connect their own open data sources from anywhere in the world. Layer neighbourhoods, transit, infrastructure, and more alongside your buildings, then tune colour scales and visualization quality for analysis."
+        "body": "Dozens of open government datasets, loaded through standard APIs with no manual preparation. Connect your own open data sources, layer neighbourhoods, transit, and infrastructure with your buildings, and adjust colour scales and rendering quality."
       },
       "openBIM": {
         "title": "openBIM viewer",
@@ -149,14 +149,14 @@
       },
       "sensors": {
         "title": "IoT sensors on the map and BIM",
-        "body": "Add live IoT sensors directly onto the map and into the BIM model. Stream readings into the digital twin to connect physical infrastructure with its digital counterpart."
+        "body": "Place live IoT sensors on the map and in the BIM model, and stream their readings into the digital twin."
       },
       "pluginsLink": "Explore the plugin gallery"
     },
     "recognition": {
       "sectionLabel": "Recognition",
-      "title": "Award-winning, internationally recognized.",
-      "subtitle": "Industry applauds our open-source, open-standards approach to digital twin infrastructure.",
+      "title": "Awards.",
+      "subtitle": "For research on open, standards-based digital twin infrastructure.",
       "openBIM": {
         "title": "bSI openBIM Awards: Professional Research (2025)",
         "body": "Winner of the Professional Research category at the buildingSMART International openBIM Awards, selected from 129 submissions across more than 50 countries. It is the first bSI openBIM Award won by a Canadian team since the program launched in 2014."
@@ -188,8 +188,8 @@
         "body": "Visualize and analyze multi-scale digital twins in a single browser-based workspace, from individual buildings to regional landscapes."
       },
       "interop": {
-        "title": "Interoperable by design",
-        "body": "Open standards and open formats. Connect existing pipelines and tools without proprietary gatekeepers."
+        "title": "Open standards",
+        "body": "Built on open standards and formats, so existing tools and pipelines can connect directly."
       },
       "extend": {
         "title": "Extend and integrate",
@@ -197,21 +197,21 @@
       },
       "deploy": {
         "title": "Deploy your way",
-        "body": "Use the managed sovereign service or self-host the AGPL-3.0 core on your infrastructure. Switch between modes without re-platforming."
+        "body": "Use the managed sovereign service or self-host the AGPL-3.0 core on your infrastructure. You can move between the two later."
       },
       "customize": {
         "title": "Customize without forking",
-        "body": "Commission specialized features on a cost-recovery basis, built on the open core so you stay on the upgrade path."
+        "body": "Commission features at cost. They are built on the open core, so you keep receiving updates."
       },
       "train": {
-        "title": "Equip your team",
-        "body": "Formal training and capacity-building programs for institutions adopting digital twin practice."
+        "title": "Training",
+        "body": "Training programs for institutions starting to work with digital twins."
       }
     },
     "solutions": {
       "sectionLabel": "Solutions",
       "title": "Pick your deployment.",
-      "subtitle": "Four routes to value, every one priced on cost-recovery, with any surplus reinvested in the platform.",
+      "subtitle": "Four options, every one priced on cost-recovery, with any surplus reinvested in the platform.",
       "groupDeployment": "Deployment",
       "groupDeploymentSub": "Run the platform in the cloud we manage, or self-host the open-source core on your own infrastructure.",
       "groupSupport": "Support",
@@ -220,7 +220,7 @@
         "tag": "Fastest path",
         "name": "Managed Cloud (SaaS)",
         "headline": "Sovereign hosting, ready in days.",
-        "body": "We run the platform on sovereign infrastructure of your choice, with included support, automatic updates, and data residency guarantees. Cost-recovery pricing, no profit margin.",
+        "body": "We host the platform on sovereign infrastructure in the region you choose. Support and updates are included. Priced at cost.",
         "feature1": "Data residency you control",
         "feature2": "Included support",
         "feature3": "Automatic updates",
@@ -231,7 +231,7 @@
         "tag": "Full control",
         "name": "Self-Managed Deployment",
         "headline": "Run the open-source core on your infrastructure.",
-        "body": "Full AGPL-3.0 source, documentation, and community support. Keep complete control over your data, network, and integrations.",
+        "body": "The full AGPL-3.0 source, with documentation and community support. Your data, network, and integrations stay under your control.",
         "feature1": "AGPL-3.0 source",
         "feature2": "Self-hosted on your infrastructure",
         "feature3": "Community support",
@@ -242,7 +242,7 @@
         "tag": "Co-build",
         "name": "Custom Development",
         "headline": "Specialized tools, built on the open core.",
-        "body": "We co-develop specialized analysis tools and platform extensions on a cost-recovery basis. Surplus reinvested. Where the work benefits the commons, it's contributed upstream.",
+        "body": "We build analysis tools and extensions with you, at cost. Work that is useful to others goes back into the open core.",
         "feature1": "Cost-recovery engagements",
         "feature2": "Built on the open core",
         "feature3": "Stays on the upgrade path",
@@ -252,8 +252,8 @@
       "training": {
         "tag": "Capacity-building",
         "name": "Training & Enablement",
-        "headline": "Equip your team to operate and extend.",
-        "body": "Workshops, documentation, and capacity-building programs for institutions adopting digital twin practice. Tailored to your team's role and proficiency.",
+        "headline": "Training for your team.",
+        "body": "Workshops, documentation, and onboarding, adapted to each person's role and experience.",
         "feature1": "Workshops & tutorials",
         "feature2": "Onboarding programs",
         "feature3": "Role-based curriculum",
@@ -263,34 +263,34 @@
     },
     "whyCdt": {
       "sectionLabel": "Why CDT?",
-      "title": "Built to remove roadblocks.",
+      "title": "What makes it different.",
       "noLockIn": {
         "title": "No vendor lock-in",
-        "body": "AGPL-3.0 license means you can always self-host, fork, or exit. Your investment in the platform is portable."
+        "body": "The AGPL-3.0 licence means you can always self-host, fork, or leave with your data."
       },
       "dataSovereignty": {
         "title": "Data sovereignty",
-        "body": "Sovereign managed hosting in the region of your choice, or fully on-premise self-hosting. You decide where your data lives."
+        "body": "Managed hosting in the region you choose, or self-hosting on your own servers."
       },
       "costRecovery": {
         "title": "Cost-recovery economics",
-        "body": "We're a non-profit. No profit margin baked in. Any surplus is reinvested in the platform rather than extracted."
+        "body": "We're a non-profit and charge at cost. Any surplus goes back into the platform."
       },
       "multidisciplinary": {
-        "title": "Multidisciplinary by design",
-        "body": "Built from the start to connect BIM, GIS, research, and operations. The platform fits the way institutions actually work."
+        "title": "Multidisciplinary",
+        "body": "Built to connect BIM, GIS, research, and building operations in one place."
       }
     },
     "leadership": {
       "sectionLabel": "Team",
-      "title": "Two decades of research and practice, grounded in community.",
-      "intro": "Collab Digital Twins is an independent not-for-profit organization, set up by the core research team at Carleton Immersive Media Studio (CIMS), the research group whose work has shaped how Canadian institutions adopt BIM, GIS, AR/VR, immersive media, digital fabrication, digital storytelling, and heritage digitization since the early 2000s.",
+      "title": "Two decades of research and practice.",
+      "intro": "Collab Digital Twins is an independent not-for-profit organization founded by the core research team of the Carleton Immersive Media Studio (CIMS), which has worked with Canadian institutions on BIM, GIS, AR/VR, immersive media, digital fabrication, digital storytelling, and heritage digitization since the early 2000s.",
       "heritage": {
         "label": "Our expertise",
         "logoAlt": "Carleton Immersive Media Studio",
-        "title": "Applied research with national reach and international standing.",
-        "body": "Founded at Carleton University's Azrieli School of Architecture and Urbanism, CIMS is one of Canada's leading applied research labs at the intersection of architecture, heritage conservation, and advanced visualization. Its work on Heritage BIM, photogrammetry, and immersive documentation has contributed to international standards and shaped a generation of practitioners.",
-        "bodyExtra": "For nearly two decades, the CIMS research team has delivered digital innovation on Canada's most significant projects, including the rehabilitation of Parliament Hill, partnering with the National Research Council, Public Services and Procurement Canada, the Department of National Defence, the Senate of Canada, and Global Affairs Canada, alongside major industry partners. Collab Digital Twins continues this approach in digital twin technologies: independent, open, and at scale.",
+        "title": "Applied research at Carleton University.",
+        "body": "CIMS is an applied research lab at Carleton University's Azrieli School of Architecture and Urbanism, working across architecture, heritage conservation, and visualization. Its work on Heritage BIM, photogrammetry, and immersive documentation has contributed to international standards.",
+        "bodyExtra": "For nearly two decades, the CIMS team has worked on major Canadian projects, including the rehabilitation of Parliament Hill, with the National Research Council, Public Services and Procurement Canada, the Department of National Defence, the Senate of Canada, Global Affairs Canada, and industry partners. Collab Digital Twins carries that work into digital twins.",
         "cta": "Visit cims.carleton.ca"
       },
       "titles": {
@@ -304,7 +304,7 @@
     "contact": {
       "sectionLabel": "Request a demo",
       "title": "Contact us.",
-      "description": "Tell us about your team and use case. We'll set up a tailored walk-through and outline a deployment path that fits.",
+      "description": "Tell us about your team and what you need. We'll set up a demo and suggest a deployment option.",
       "audienceLabel": "Your context",
       "audienceAec": "Architecture / engineering",
       "audiencePublic": "Government / public sector",
@@ -323,10 +323,10 @@
     },
     "footer": {
       "tagline": "building digital connections, together",
-      "description": "Multi-scale digital twin infrastructure for institutions. Developed using open standards.",
-      "governance": "Non-profit organization. Board-governed. Surplus reinvested in the platform and the community.",
+      "description": "Multi-scale digital twin infrastructure for institutions, built on open standards.",
+      "governance": "Board-governed non-profit. Surplus goes back into the platform.",
       "license": "Licensed under AGPL 3.0",
-      "stewardship": "Stewarded by a Non-profit organization for long-term public benefit",
+      "stewardship": "Run by a non-profit for public benefit",
       "copyright": "Collab Digital Twins. All rights reserved.",
       "navigate": "Navigate",
       "navAbout": "About Us",
@@ -373,7 +373,7 @@
     "how": {
       "label": "How it works",
       "title": "Add your own features without changing CDT core.",
-      "body": "CDT core stays general and dependable for every organization. Domain-specific work lives in plugins that each organization builds, owns and maintains.",
+      "body": "CDT core stays general. Work specific to a domain goes in plugins that each organization builds and maintains.",
       "points": {
         "core": {
           "title": "No change to core",
@@ -385,7 +385,7 @@
         },
         "enable": {
           "title": "Two-level opt-in",
-          "body": "An administrator adds a plugin to the organization, then each person chooses whether it runs for them. Nothing appears because an update shipped it."
+          "body": "An administrator adds a plugin to the organization, then each person chooses whether it runs for them. An update never turns a plugin on by itself."
         },
         "standards": {
           "title": "Open standards",
@@ -397,8 +397,7 @@
     },
     "build": {
       "label": "Build your own",
-      "title": "Start from something that already runs.",
-      "body": "create-cdt-plugin generates a working plugin from a few answers, including the manifest, the build configuration and the translations. The docs also cover building a plugin with an AI coding assistant.",
+      "title": "Visit our documentation.",
       "firstPlugin": "First plugin",
       "withAi": "Build with AI",
       "community": "Community plugins"
@@ -410,7 +409,7 @@
       },
       "planning": {
         "name": "Planning",
-        "body": "City and asset data turned into evidence for decisions, from permits to what-if scenarios."
+        "body": "City and asset data for decisions, from permits to what-if scenarios."
       },
       "facility-management": {
         "name": "Facility management",

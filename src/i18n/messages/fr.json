@@ -11,7 +11,7 @@
     "hero": {
       "tagline": "Bâtir des connexions numériques, ensemble",
       "title": "Jumeaux numériques multi-échelles.",
-      "description": "Une plateforme ouverte, dans le navigateur, pour créer, héberger et explorer des jumeaux numériques, déployée à votre manière, personnalisée selon vos besoins et libre de tout verrouillage propriétaire. Économie de recouvrement des coûts. Code source disponible.",
+      "description": "Une plateforme de jumeaux numériques open source, dans le navigateur. Hébergez-la vous-même ou confiez-nous l'hébergement, au prix coûtant, sans verrouillage propriétaire.",
       "secondaryCta": "Explorer la plateforme",
       "docsButton": "Documentations",
       "sourceCodeButton": "GitHub",
@@ -19,7 +19,7 @@
     },
     "metadata": {
       "title": "Collab Digital Twins",
-      "description": "Une plateforme ouverte, dans le navigateur, pour créer, héberger et explorer des jumeaux numériques, déployée à votre manière, personnalisée selon vos besoins et libre de tout verrouillage propriétaire. Économie de recouvrement des coûts. Code source disponible."
+      "description": "Une plateforme de jumeaux numériques open source, dans le navigateur. Hébergez-la vous-même ou confiez-nous l'hébergement, au prix coûtant, sans verrouillage propriétaire."
     },
     "trustedBy": {
       "heading": "Ils nous font confiance"
@@ -34,15 +34,15 @@
       },
       "services": {
         "eyebrow": "Services",
-        "title": "Déploiement et accompagnement, à votre manière.",
-        "subtitle": "Des façons flexibles de déployer la plateforme et un accompagnement concret pour l'exploiter et l'étendre."
+        "title": "Déploiement et accompagnement.",
+        "subtitle": "Les façons de déployer la plateforme, et de l'aide pour l'exploiter et l'étendre."
       }
     },
     "docsHero": {
       "eyebrow": "Documentation",
       "titleAccent": "Explorez",
       "title": "la documentation de la plateforme CDT",
-      "subtitle": "Consultez nos guides, notre documentation et nos exemples pour bâtir sur la plateforme CDT.",
+      "subtitle": "Guides, référence et exemples pour la plateforme CDT.",
       "startLabel": "Par où souhaitez-vous commencer ?",
       "user": {
         "tab": "01 · Utiliser",
@@ -65,7 +65,7 @@
     "faq": {
       "eyebrow": "FAQ",
       "title": "Foire aux questions",
-      "subtitle": "Des réponses claires sur l'endroit où vivent vos données, qui peut y accéder, si elles sont sécurisées et confidentielles, et comment une plateforme ouverte vous garde aux commandes.",
+      "subtitle": "Où vivent vos données, qui peut y accéder, et comment vous en gardez le contrôle.",
       "stillQuestions": "Une question à laquelle nous n'avons pas répondu ?",
       "contactCta": "Parler à l'équipe",
       "items": [
@@ -87,7 +87,7 @@
         },
         {
           "question": "La plateforme est-elle réellement open source ?",
-          "answer": "Oui. Le cœur est publié sous licence AGPL-3.0 : vous pouvez lire, auditer, héberger et modifier le code source. Il n'y a aucune boîte noire propriétaire. Une licence commerciale distincte est proposée aux organisations qui ont besoin de conditions différentes, et tout revenu finance la mission de l'organisme sans but lucratif.",
+          "answer": "Oui. Le cœur est publié sous licence AGPL-3.0 : vous pouvez lire, auditer, héberger et modifier le code source. Une licence commerciale distincte est proposée aux organisations qui ont besoin de conditions différentes, et ces revenus financent l'organisme sans but lucratif.",
           "link": {
             "href": "https://github.com/CollabDigitalTwins/core",
             "label": "Consulter le code source sur GitHub"
@@ -95,7 +95,7 @@
         },
         {
           "question": "Comment éviter le verrouillage propriétaire ?",
-          "answer": "La plateforme repose sur des standards ouverts (IFC, GeoJSON, LAS, BCF et IDS), vous pouvez donc exporter vos données en masse et héberger vous-même le cœur open source à tout moment. Vous pouvez même ajouter de nouveaux outils et visualiseurs via le système de plugiciels, sans dupliquer le code. Votre investissement reste transférable.",
+          "answer": "La plateforme repose sur des standards ouverts (IFC, GeoJSON, LAS, BCF et IDS) : vous pouvez exporter vos données en masse et héberger vous-même le cœur open source à tout moment. Vous pouvez aussi ajouter des outils et des visionneuses avec le système de plugiciels, sans dupliquer le code.",
           "link": {
             "href": "https://docs.collabdt.org/docs/concepts/open-standards",
             "label": "Voir les standards ouverts que nous utilisons"
@@ -103,7 +103,7 @@
         },
         {
           "question": "Pouvons-nous héberger sur notre propre infrastructure ?",
-          "answer": "Absolument. CDT est livré sous forme de pile conteneurisée qui démarre avec une seule commande via Docker ou Podman, entièrement sur site ou dans votre propre nuage, vous donnant un contrôle complet sur les données, le réseau et les intégrations.",
+          "answer": "Oui. CDT est livré sous forme de pile conteneurisée qui démarre avec une seule commande via Docker ou Podman, sur site ou dans votre propre nuage.",
           "link": {
             "href": "https://docs.collabdt.org/docs/deployment/self-hosting",
             "label": "Lire le guide d'auto-hébergement"
@@ -126,10 +126,10 @@
     "demos": {
       "sectionLabel": "Démos",
       "title": "Voyez la plateforme en action.",
-      "subtitle": "De courtes démonstrations de la plateforme en action, de la vue d'ensemble aux outils ciblés sur des cas d'usage précis.",
+      "subtitle": "De courtes vidéos, de la vue d'ensemble aux outils pour des cas d'usage précis.",
       "general": {
         "title": "Vue d'ensemble de la plateforme",
-        "body": "Une visite guidée de l'espace de travail du jumeau numérique, réunissant BIM, SIG et données ouvertes dans une seule session de navigateur, avec les outils que les institutions utilisent réellement au quotidien."
+        "body": "Une visite de l'espace de travail : BIM, SIG et données ouvertes réunis dans une seule session de navigateur."
       },
       "viewers": {
         "title": "Visionneuses de la plateforme",
@@ -137,11 +137,11 @@
       },
       "organizational": {
         "title": "Intégration BIM + SIG",
-        "body": "Les données BIM à l'échelle du bâtiment et les données SIG à l'échelle de l'infrastructure se chargent ensemble dans un même environnement de navigateur, avec une géolocalisation précise et la prise en charge de plusieurs systèmes de coordonnées. Des portefeuilles de plusieurs gigaoctets se résolvent en moins de deux secondes par modèle, et les utilisateurs peuvent déposer des commentaires et modèles géolocalisés sur la carte pour collaborer."
+        "body": "Les données BIM à l'échelle du bâtiment et les données SIG à l'échelle de l'infrastructure se chargent ensemble dans le navigateur, avec une géolocalisation précise et plusieurs systèmes de coordonnées. Des portefeuilles de plusieurs gigaoctets se chargent en moins de deux secondes par modèle. Les utilisateurs peuvent placer des commentaires et des modèles géolocalisés sur la carte."
       },
       "open-data": {
         "title": "Fédération de données ouvertes",
-        "body": "Fédère des dizaines de jeux de données gouvernementales ouvertes via des API standardisées et sans préparation manuelle, et les utilisateurs peuvent connecter leurs propres sources de données ouvertes partout dans le monde. Superposez quartiers, transport, infrastructure et plus à vos bâtiments, puis ajustez les échelles de couleurs et la qualité de visualisation pour l'analyse."
+        "body": "Des dizaines de jeux de données gouvernementales ouvertes, chargés via des API standard sans préparation manuelle. Connectez vos propres sources de données ouvertes, superposez quartiers, transport et infrastructure à vos bâtiments, et ajustez les échelles de couleurs et la qualité du rendu."
       },
       "openBIM": {
         "title": "Visionneuse openBIM",
@@ -149,14 +149,14 @@
       },
       "sensors": {
         "title": "Capteurs IoT sur la carte et BIM",
-        "body": "Ajoutez des capteurs IoT en direct directement sur la carte et dans le modèle BIM. Diffusez les lectures vers le jumeau numérique pour relier l'infrastructure physique à son pendant numérique."
+        "body": "Placez des capteurs IoT en direct sur la carte et dans le modèle BIM, et transmettez leurs lectures au jumeau numérique."
       },
       "pluginsLink": "Explorer la galerie de plugiciels"
     },
     "recognition": {
       "sectionLabel": "Reconnaissance",
-      "title": "Primée, reconnue à l'international.",
-      "subtitle": "L'industrie salue notre approche libre et fondée sur des standards ouverts pour l'infrastructure de jumeaux numériques.",
+      "title": "Prix.",
+      "subtitle": "Pour nos travaux de recherche sur une infrastructure de jumeaux numériques ouverte et fondée sur des standards.",
       "openBIM": {
         "title": "Prix bSI openBIM : Recherche professionnelle (2025)",
         "body": "Gagnant de la catégorie Recherche professionnelle aux Prix openBIM de buildingSMART International, sélectionné parmi 129 candidatures provenant de plus de 50 pays. C'est le premier prix bSI openBIM remporté par une équipe canadienne depuis la création du programme en 2014."
@@ -182,14 +182,14 @@
     },
     "capabilities": {
       "sectionLabel": "Capacités",
-      "title": "Ce que la plateforme permet.",
+      "title": "Ce que fait la plateforme.",
       "bridge": {
         "title": "Relier BIM, SIG et données ouvertes",
         "body": "Visualisez et analysez des jumeaux numériques multi-échelles dans un seul espace de travail dans le navigateur, du bâtiment unique aux paysages régionaux."
       },
       "interop": {
-        "title": "Interopérable par conception",
-        "body": "Standards ouverts et formats ouverts. Connectez vos pipelines et outils existants sans gardiens propriétaires."
+        "title": "Standards ouverts",
+        "body": "Fondée sur des standards et formats ouverts, pour que vos outils et chaînes de traitement existants s'y connectent directement."
       },
       "extend": {
         "title": "Étendre et intégrer",
@@ -197,30 +197,30 @@
       },
       "deploy": {
         "title": "Déployez à votre manière",
-        "body": "Utilisez le service géré souverain ou auto-hébergez le cœur AGPL-3.0 sur votre infrastructure. Changez de mode sans changer de plateforme."
+        "body": "Utilisez le service géré souverain ou hébergez vous-même le cœur AGPL-3.0 sur votre infrastructure. Vous pourrez passer de l'un à l'autre plus tard."
       },
       "customize": {
         "title": "Personnaliser sans forker",
-        "body": "Commandez des fonctionnalités spécialisées sur la base du recouvrement des coûts, bâties sur le cœur ouvert pour rester sur la voie des mises à jour."
+        "body": "Commandez des fonctionnalités au prix coûtant. Elles sont bâties sur le cœur ouvert, vous continuez donc de recevoir les mises à jour."
       },
       "train": {
-        "title": "Outillez votre équipe",
-        "body": "Programmes formels de formation et de renforcement des capacités pour les institutions qui adoptent la pratique des jumeaux numériques."
+        "title": "Formation",
+        "body": "Des programmes de formation pour les institutions qui commencent à travailler avec des jumeaux numériques."
       }
     },
     "solutions": {
       "sectionLabel": "Solutions",
       "title": "Choisissez votre déploiement.",
-      "subtitle": "Quatre voies vers la valeur, toutes tarifées au coût, tout surplus étant réinvesti dans la plateforme.",
+      "subtitle": "Quatre options, toutes au prix coûtant. Tout surplus est réinvesti dans la plateforme.",
       "groupDeployment": "Déploiement",
       "groupDeploymentSub": "Exécutez la plateforme dans l'infonuagique que nous gérons, ou hébergez vous-même le cœur open source sur votre propre infrastructure.",
       "groupSupport": "Accompagnement",
-      "groupSupportSub": "Co-développez des outils spécialisés et outillez votre équipe pour exploiter et étendre la plateforme.",
+      "groupSupportSub": "Des outils sur mesure conçus avec vous, et de la formation pour votre équipe.",
       "managedCloud": {
         "tag": "Voie la plus rapide",
         "name": "Cloud géré (SaaS)",
         "headline": "Hébergement souverain, prêt en quelques jours.",
-        "body": "Nous exécutons la plateforme sur une infrastructure souveraine de votre choix, avec support inclus, mises à jour automatiques et garanties de résidence des données. Tarification au coût, sans marge.",
+        "body": "Nous hébergeons la plateforme sur une infrastructure souveraine dans la région de votre choix. Support et mises à jour inclus. Au prix coûtant.",
         "feature1": "Résidence des données sous votre contrôle",
         "feature2": "Support inclus",
         "feature3": "Mises à jour automatiques",
@@ -231,7 +231,7 @@
         "tag": "Contrôle total",
         "name": "Déploiement auto-géré",
         "headline": "Exécutez le cœur open source sur votre infrastructure.",
-        "body": "Source AGPL-3.0 complète, documentation et soutien communautaire. Gardez le contrôle total sur vos données, votre réseau et vos intégrations.",
+        "body": "Le code source AGPL-3.0 complet, avec documentation et soutien communautaire. Vos données, votre réseau et vos intégrations restent sous votre contrôle.",
         "feature1": "Source AGPL-3.0",
         "feature2": "Auto-hébergé sur votre infrastructure",
         "feature3": "Soutien communautaire",
@@ -242,7 +242,7 @@
         "tag": "Co-construction",
         "name": "Développement personnalisé",
         "headline": "Outils spécialisés, bâtis sur le cœur ouvert.",
-        "body": "Nous co-développons des outils d'analyse spécialisés et des extensions de la plateforme sur la base du recouvrement des coûts. Surplus réinvesti. Là où le travail bénéficie au commun, il est reversé en amont.",
+        "body": "Nous développons avec vous des outils d'analyse et des extensions, au prix coûtant. Ce qui peut servir à d'autres est reversé dans le cœur ouvert.",
         "feature1": "Engagements au coût",
         "feature2": "Bâti sur le cœur ouvert",
         "feature3": "Reste sur la voie des mises à jour",
@@ -252,8 +252,8 @@
       "training": {
         "tag": "Renforcement des capacités",
         "name": "Formation et habilitation",
-        "headline": "Outillez votre équipe pour exploiter et étendre.",
-        "body": "Ateliers, documentation et programmes de renforcement des capacités pour les institutions qui adoptent la pratique des jumeaux numériques. Adaptés au rôle et au niveau de votre équipe.",
+        "headline": "De la formation pour votre équipe.",
+        "body": "Ateliers, documentation et intégration, adaptés au rôle et à l'expérience de chacun.",
         "feature1": "Ateliers et tutoriels",
         "feature2": "Programmes d'intégration",
         "feature3": "Cursus par rôle",
@@ -263,34 +263,34 @@
     },
     "whyCdt": {
       "sectionLabel": "Pourquoi CDT?",
-      "title": "Conçu pour éliminer les obstacles.",
+      "title": "Ce qui la distingue.",
       "noLockIn": {
         "title": "Pas de verrouillage propriétaire",
-        "body": "La licence AGPL-3.0 signifie que vous pouvez toujours auto-héberger, forker ou sortir. Votre investissement dans la plateforme est portable."
+        "body": "La licence AGPL-3.0 vous permet toujours d'auto-héberger, de forker ou de partir avec vos données."
       },
       "dataSovereignty": {
         "title": "Souveraineté des données",
-        "body": "Hébergement géré souverain dans la région de votre choix, ou auto-hébergement entièrement sur site. Vous décidez où vos données résident."
+        "body": "Hébergement géré dans la région de votre choix, ou auto-hébergement sur vos propres serveurs."
       },
       "costRecovery": {
         "title": "Économie de recouvrement des coûts",
-        "body": "Nous sommes un OBNL. Aucune marge bénéficiaire intégrée. Tout surplus est réinvesti dans la plateforme plutôt qu'extrait."
+        "body": "Nous sommes un OBNL et facturons au prix coûtant. Tout surplus est réinvesti dans la plateforme."
       },
       "multidisciplinary": {
-        "title": "Multidisciplinaire par conception",
-        "body": "Conçu dès le départ pour relier BIM, SIG, recherche et opérations. La plateforme épouse la façon dont les institutions travaillent réellement."
+        "title": "Multidisciplinaire",
+        "body": "Conçue pour relier BIM, SIG, recherche et exploitation des bâtiments en un seul endroit."
       }
     },
     "leadership": {
       "sectionLabel": "Équipe",
-      "title": "Deux décennies de recherche et de pratique, ancrées dans une communauté.",
-      "intro": "Collab Digital Twins est un organisme à but non lucratif indépendant, créé par l'équipe de recherche principale du Carleton Immersive Media Studio (CIMS), le groupe de recherche dont les travaux façonnent depuis le début des années 2000 la manière dont les institutions canadiennes adoptent le BIM, le SIG, la RA/RV, les médias immersifs, la fabrication numérique, la narration numérique et la numérisation du patrimoine.",
+      "title": "Deux décennies de recherche et de pratique.",
+      "intro": "Collab Digital Twins est un organisme indépendant à but non lucratif fondé par l'équipe de recherche principale du Carleton Immersive Media Studio (CIMS), qui travaille avec des institutions canadiennes sur le BIM, le SIG, la RA/RV, les médias immersifs, la fabrication numérique, la narration numérique et la numérisation du patrimoine depuis le début des années 2000.",
       "heritage": {
         "label": "Notre expertise",
         "logoAlt": "Carleton Immersive Media Studio",
-        "title": "Une recherche appliquée d'envergure nationale et de réputation internationale.",
-        "body": "Fondé à la Azrieli School of Architecture and Urbanism de l'Université Carleton, le CIMS est l'un des principaux laboratoires de recherche appliquée au Canada, à l'intersection de l'architecture, de la conservation du patrimoine et de la visualisation avancée. Ses travaux sur le BIM patrimonial (HBIM), la photogrammétrie et la documentation immersive contribuent à des normes internationales et ont formé toute une génération de praticiens.",
-        "bodyExtra": "Depuis près de vingt ans, l'équipe de recherche du CIMS apporte de l'innovation numérique aux projets les plus significatifs au Canada, y compris la réhabilitation de la Colline du Parlement, en partenariat avec le Conseil national de recherches, Services publics et Approvisionnement Canada, le ministère de la Défense nationale, le Sénat du Canada et Affaires mondiales Canada, aux côtés de grands partenaires industriels. Collab Digital Twins poursuit cette approche dans les technologies de jumeaux numériques : de façon indépendante, ouverte et à grande échelle.",
+        "title": "Recherche appliquée à l'Université Carleton.",
+        "body": "Le CIMS est un laboratoire de recherche appliquée de la Azrieli School of Architecture and Urbanism de l'Université Carleton, à la croisée de l'architecture, de la conservation du patrimoine et de la visualisation. Ses travaux sur le BIM patrimonial (HBIM), la photogrammétrie et la documentation immersive ont contribué à des normes internationales.",
+        "bodyExtra": "Depuis près de vingt ans, l'équipe du CIMS travaille sur de grands projets canadiens, dont la réhabilitation de la Colline du Parlement, avec le Conseil national de recherches, Services publics et Approvisionnement Canada, le ministère de la Défense nationale, le Sénat du Canada, Affaires mondiales Canada et des partenaires industriels. Collab Digital Twins poursuit ce travail dans les jumeaux numériques.",
         "cta": "Visitez cims.carleton.ca"
       },
       "titles": {
@@ -304,7 +304,7 @@
     "contact": {
       "sectionLabel": "Demander une démo",
       "title": "Contactez-nous.",
-      "description": "Parlez-nous de votre équipe et de votre cas d'usage. Nous organiserons une démonstration sur mesure et esquisserons un chemin de déploiement adapté.",
+      "description": "Parlez-nous de votre équipe et de vos besoins. Nous organiserons une démo et vous proposerons une option de déploiement.",
       "audienceLabel": "Votre contexte",
       "audienceAec": "Architecture / ingénierie",
       "audiencePublic": "Gouvernement / secteur public",
@@ -323,10 +323,10 @@
     },
     "footer": {
       "tagline": "construire des connexions numériques, ensemble",
-      "description": "Infrastructure de jumeau numérique multi-échelles pour les institutions. Développée à partir de standards ouverts. Tarification au coût, sans verrouillage propriétaire.",
-      "governance": "Société canadienne à but non lucratif. Gouvernée par un conseil d'administration. Source AGPL-3.0. Surplus réinvesti dans la plateforme et la communauté.",
+      "description": "Infrastructure de jumeaux numériques multi-échelles pour les institutions, fondée sur des standards ouverts.",
+      "governance": "Organisme sans but lucratif dirigé par un conseil d'administration. Le surplus est réinvesti dans la plateforme.",
       "license": "Sous licence AGPL 3.0",
-      "stewardship": "Géré par un organisme canadien à but non lucratif pour l'intérêt public à long terme",
+      "stewardship": "Géré par un organisme sans but lucratif, dans l'intérêt public",
       "copyright": "Collab Digital Twins. Tous droits réservés.",
       "navigate": "Naviguer",
       "navAbout": "À propos de nous",
@@ -373,7 +373,7 @@
     "how": {
       "label": "Fonctionnement",
       "title": "Ajoutez vos propres fonctionnalités sans modifier le cœur de CDT.",
-      "body": "Le cœur de CDT reste général et fiable pour toutes les organisations. Le travail propre à un domaine vit dans des plugiciels que chaque organisation conçoit, possède et maintient.",
+      "body": "Le cœur de CDT reste général. Le travail propre à un domaine va dans des plugiciels que chaque organisation conçoit et maintient.",
       "points": {
         "core": {
           "title": "Aucun changement au cœur",
@@ -385,7 +385,7 @@
         },
         "enable": {
           "title": "Activation à deux niveaux",
-          "body": "Un administrateur ajoute le plugiciel à l’organisation, puis chaque personne choisit s’il s’exécute pour elle. Rien n’apparaît du seul fait d’une mise à jour."
+          "body": "Un administrateur ajoute le plugiciel à l’organisation, puis chaque personne choisit s’il s’exécute pour elle. Une mise à jour n’active jamais un plugiciel d’elle-même."
         },
         "standards": {
           "title": "Normes ouvertes",
@@ -397,8 +397,7 @@
     },
     "build": {
       "label": "Créer le vôtre",
-      "title": "Partez de quelque chose qui fonctionne déjà.",
-      "body": "create-cdt-plugin génère un plugiciel fonctionnel à partir de quelques réponses, y compris le manifeste, la configuration de compilation et les traductions. La documentation couvre aussi la création d’un plugiciel avec un assistant de programmation IA.",
+      "title": "Consultez notre documentation.",
       "firstPlugin": "Premier plugiciel",
       "withAi": "Créer avec l’IA",
       "community": "Plugiciels de la communauté"
@@ -410,7 +409,7 @@
       },
       "planning": {
         "name": "Planification",
-        "body": "Les données de la ville et des actifs mises au service des décisions, des permis aux scénarios prospectifs."
+        "body": "Les données de la ville et des actifs au service des décisions, des permis aux scénarios prospectifs."
       },
       "facility-management": {
         "name": "Gestion des installations",

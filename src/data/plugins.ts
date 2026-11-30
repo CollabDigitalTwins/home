@@ -48,7 +48,7 @@ export const PLUGINS: PluginEntry[] = [
     description: {
       En: 'Live aircraft worldwide from the OpenSky Network. Filter by country and altitude, follow a flight track, and show airports by size or find one by code.',
       Fr: 'Les aéronefs en vol dans le monde entier, en direct depuis l’OpenSky Network. Filtrez par pays et par altitude, suivez la trajectoire d’un vol, et affichez les aéroports selon leur taille ou trouvez-en un par son code.',
-      Es: 'Aeronaves en vuelo en todo el mundo, en directo desde OpenSky Network. Filtre por país y altitud, siga la trayectoria de un vuelo, y muestre los aeropuertos por tamaño o busque uno por su código.',
+      Es: 'Aeronaves en vuelo en todo el mundo, en directo desde OpenSky Network. Filtra por país y altitud, sigue la trayectoria de un vuelo, y muestra los aeropuertos por tamaño o busca uno por su código.',
     },
     video: 'cdt-ps-airplanes.mp4',
     thumbnailTime: 11,
@@ -114,7 +114,7 @@ export const PLUGINS: PluginEntry[] = [
     description: {
       En: 'An estimated electrical grid for one neighbourhood, drawn from OpenStreetMap. Cut a line or a transformer and see which buildings lose power. The layout is an estimate, not the utility’s records.',
       Fr: 'Un réseau électrique estimé pour un quartier, tracé à partir d’OpenStreetMap. Coupez une ligne ou un transformateur et voyez quels bâtiments perdent le courant. Le tracé est une estimation, pas le registre du distributeur.',
-      Es: 'Una red eléctrica estimada para un barrio, trazada a partir de OpenStreetMap. Corte una línea o un transformador y vea qué edificios se quedan sin electricidad. El trazado es una estimación, no el registro de la distribuidora.',
+      Es: 'Una red eléctrica estimada para un barrio, trazada a partir de OpenStreetMap. Corta una línea o un transformador y mira qué edificios se quedan sin electricidad. El trazado es una estimación, no el registro de la distribuidora.',
     },
     video: 'cdt-ps-electric grid.mp4',
     thumbnailTime: 7,
