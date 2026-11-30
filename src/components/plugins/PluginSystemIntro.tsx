@@ -36,7 +36,7 @@ export default function PluginSystemIntro() {
             ))}
           </div>
 
-          <div className="mt-16">
+          {/* <div className="mt-16">
             <h3 className="section-label mb-5">{t('surfacesTitle')}</h3>
             <DocsEmbed
               id="plugin-surfaces"
@@ -46,7 +46,7 @@ export default function PluginSystemIntro() {
               docsLabel={t('openInDocs')}
               frameless
             />
-          </div>
+          </div> */}
         </div>
       </div>
     </section>

@@ -11,7 +11,7 @@
     "hero": {
       "tagline": "Construyendo conexiones digitales, juntos",
       "title": "Gemelos digitales multi-escala.",
-      "description": "Una plataforma abierta, en el navegador, para crear, alojar y explorar gemelos digitales, desplegada a tu manera, personalizada según tus necesidades y libre de bloqueo propietario. Economía de recuperación de costos. Código fuente disponible.",
+      "description": "Una plataforma de gemelos digitales de código abierto que funciona en el navegador. Alójala tú mismo o deja que la alojemos nosotros, a precio de costo y sin dependencia de proveedor.",
       "secondaryCta": "Explorar la plataforma",
       "docsButton": "Documentación",
       "sourceCodeButton": "GitHub",
@@ -19,7 +19,7 @@
     },
     "metadata": {
       "title": "Collab Digital Twins",
-      "description": "Una plataforma abierta, en el navegador, para crear, alojar y explorar gemelos digitales, desplegada a tu manera, personalizada según tus necesidades y libre de bloqueo propietario. Economía de recuperación de costos. Código fuente disponible."
+      "description": "Una plataforma de gemelos digitales de código abierto que funciona en el navegador. Alójala tú mismo o deja que la alojemos nosotros, a precio de costo y sin dependencia de proveedor."
     },
     "trustedBy": {
       "heading": "Confían en nosotros"
@@ -34,15 +34,15 @@
       },
       "services": {
         "eyebrow": "Servicios",
-        "title": "Despliegue y soporte, a tu manera.",
-        "subtitle": "Formas flexibles de desplegar la plataforma y soporte práctico para operarla y extenderla."
+        "title": "Despliegue y soporte.",
+        "subtitle": "Formas de desplegar la plataforma, y ayuda para operarla y ampliarla."
       }
     },
     "docsHero": {
       "eyebrow": "Documentación",
       "titleAccent": "Explora",
       "title": "la documentación de la plataforma CDT",
-      "subtitle": "Consulta nuestras guías, documentación y ejemplos para construir sobre la plataforma CDT.",
+      "subtitle": "Guías, referencia y ejemplos para la plataforma CDT.",
       "startLabel": "¿Por dónde te gustaría empezar?",
       "user": {
         "tab": "01 · Usar",
@@ -65,7 +65,7 @@
     "faq": {
       "eyebrow": "FAQ",
       "title": "Preguntas frecuentes",
-      "subtitle": "Respuestas claras sobre dónde viven tus datos, quién puede acceder a ellos, si están seguros y son privados, y cómo una plataforma abierta te mantiene al mando.",
+      "subtitle": "Dónde están tus datos, quién puede acceder a ellos y cómo mantienes el control.",
       "stillQuestions": "¿Tienes una pregunta que no hayamos respondido?",
       "contactCta": "Habla con el equipo",
       "items": [
@@ -87,7 +87,7 @@
         },
         {
           "question": "¿La plataforma es realmente de código abierto?",
-          "answer": "Sí. El núcleo se publica bajo la licencia AGPL-3.0, por lo que puedes leer, auditar, autoalojar y modificar el código fuente. No hay ninguna caja negra propietaria. Existe una licencia comercial aparte para las organizaciones que necesitan otras condiciones, y cualquier ingreso financia la misión de la organización sin fines de lucro.",
+          "answer": "Sí. El núcleo se publica bajo la licencia AGPL-3.0, así que puedes leer, auditar, autoalojar y modificar el código. Hay una licencia comercial aparte para organizaciones que necesitan otras condiciones, y esos ingresos financian la organización sin fines de lucro.",
           "link": {
             "href": "https://github.com/CollabDigitalTwins/core",
             "label": "Explora el código en GitHub"
@@ -95,7 +95,7 @@
         },
         {
           "question": "¿Cómo evitamos el bloqueo propietario?",
-          "answer": "La plataforma está construida sobre estándares abiertos (IFC, GeoJSON, LAS, BCF e IDS), por lo que puedes exportar tus datos de forma masiva y autoalojar el núcleo de código abierto en cualquier momento. Incluso puedes añadir nuevas herramientas y visores mediante el sistema de complementos, sin bifurcar el código. Tu inversión sigue siendo portable.",
+          "answer": "La plataforma se basa en estándares abiertos (IFC, GeoJSON, LAS, BCF e IDS), así que puedes exportar tus datos en bloque y autoalojar el núcleo de código abierto en cualquier momento. También puedes añadir herramientas y visores con el sistema de plugins, sin bifurcar el código.",
           "link": {
             "href": "https://docs.collabdt.org/docs/concepts/open-standards",
             "label": "Mira los estándares abiertos que usamos"
@@ -103,7 +103,7 @@
         },
         {
           "question": "¿Podemos autoalojar en nuestra propia infraestructura?",
-          "answer": "Por supuesto. CDT se distribuye como una pila en contenedores que arranca con un solo comando mediante Docker o Podman, completamente en tus instalaciones o en tu propia nube, dándote control total sobre los datos, la red y las integraciones.",
+          "answer": "Sí. CDT se distribuye como un stack en contenedores que se inicia con un solo comando con Docker o Podman, en tus propios servidores o en tu propia nube.",
           "link": {
             "href": "https://docs.collabdt.org/docs/deployment/self-hosting",
             "label": "Lee la guía de autoalojamiento"
@@ -126,10 +126,10 @@
     "demos": {
       "sectionLabel": "Demos",
       "title": "Ve la plataforma en acción.",
-      "subtitle": "Breves recorridos de la plataforma en acción, desde la visión general hasta herramientas enfocadas a casos de uso específicos.",
+      "subtitle": "Videos cortos, desde una vista general hasta herramientas para casos de uso concretos.",
       "general": {
         "title": "Vista general de la plataforma",
-        "body": "Un recorrido guiado por el espacio de trabajo del gemelo digital, que reúne BIM, GIS y datos abiertos en una sola sesión del navegador, con las herramientas que las instituciones realmente usan en su día a día."
+        "body": "Un recorrido por el espacio de trabajo: BIM, SIG y datos abiertos juntos en una sola sesión del navegador."
       },
       "viewers": {
         "title": "Visores de la plataforma",
@@ -137,11 +137,11 @@
       },
       "organizational": {
         "title": "Integración BIM + GIS",
-        "body": "Los datos BIM a escala de edificio y los datos GIS a escala de infraestructura cargan juntos en un mismo entorno de navegador, con geolocalización precisa y soporte para múltiples sistemas de coordenadas. Portafolios de varios gigabytes se resuelven en menos de dos segundos por modelo, y las personas usuarias pueden colocar comentarios y modelos geolocalizados sobre el mapa para colaborar."
+        "body": "Los datos BIM a escala de edificio y los datos SIG a escala de infraestructura se cargan juntos en el navegador, con geolocalización precisa y varios sistemas de coordenadas. Portafolios de varios gigabytes se cargan en menos de dos segundos por modelo. Los usuarios pueden colocar comentarios y modelos geolocalizados en el mapa."
       },
       "open-data": {
         "title": "Federación de datos abiertos",
-        "body": "Federa decenas de conjuntos de datos gubernamentales abiertos mediante APIs estandarizadas y sin preparación manual, y las personas usuarias pueden conectar sus propias fuentes de datos abiertos desde cualquier lugar del mundo. Superpone barrios, transporte, infraestructura y más junto a tus edificios, y ajusta escalas de color y calidad de visualización para el análisis."
+        "body": "Decenas de conjuntos de datos gubernamentales abiertos, cargados con API estándar sin preparación manual. Conecta tus propias fuentes de datos abiertos, superpone barrios, transporte e infraestructura con tus edificios, y ajusta las escalas de color y la calidad de visualización."
       },
       "openBIM": {
         "title": "Visor openBIM",
@@ -149,14 +149,14 @@
       },
       "sensors": {
         "title": "Sensores IoT en el mapa y BIM",
-        "body": "Añade sensores IoT en vivo directamente sobre el mapa y dentro del modelo BIM. Transmite lecturas al gemelo digital para conectar la infraestructura física con su contraparte digital."
+        "body": "Coloca sensores IoT en directo en el mapa y en el modelo BIM, y envía sus lecturas al gemelo digital."
       },
       "pluginsLink": "Explorar la galería de plugins"
     },
     "recognition": {
       "sectionLabel": "Reconocimiento",
-      "title": "Galardonada y reconocida internacionalmente.",
-      "subtitle": "La industria aplaude nuestro enfoque de código abierto y estándares abiertos para la infraestructura de gemelos digitales.",
+      "title": "Premios.",
+      "subtitle": "Por nuestra investigación en infraestructura de gemelos digitales abierta y basada en estándares.",
       "openBIM": {
         "title": "Premios bSI openBIM: Investigación profesional (2025)",
         "body": "Ganador en la categoría de Investigación Profesional en los Premios openBIM de buildingSMART International, seleccionado entre 129 candidaturas de más de 50 países. Es el primer premio bSI openBIM ganado por un equipo canadiense desde la creación del programa en 2014."
@@ -182,14 +182,14 @@
     },
     "capabilities": {
       "sectionLabel": "Capacidades",
-      "title": "Lo que la plataforma habilita.",
+      "title": "Qué hace la plataforma.",
       "bridge": {
         "title": "Conectar BIM, GIS y datos abiertos",
         "body": "Visualiza y analiza gemelos digitales multi-escala en un único espacio de trabajo en el navegador, desde edificios individuales hasta paisajes regionales."
       },
       "interop": {
-        "title": "Interoperable por diseño",
-        "body": "Estándares abiertos y formatos abiertos. Conecta tus tuberías y herramientas existentes sin guardianes propietarios."
+        "title": "Estándares abiertos",
+        "body": "Basada en estándares y formatos abiertos, para que tus herramientas y flujos existentes se conecten directamente."
       },
       "extend": {
         "title": "Extender e integrar",
@@ -197,30 +197,30 @@
       },
       "deploy": {
         "title": "Despliega a tu manera",
-        "body": "Usa el servicio gestionado soberano o auto-aloja el núcleo AGPL-3.0 en tu infraestructura. Cambia entre modos sin re-plataformar."
+        "body": "Usa el servicio gestionado soberano o autoaloja el núcleo AGPL-3.0 en tu infraestructura. Puedes cambiar de uno a otro más adelante."
       },
       "customize": {
         "title": "Personaliza sin bifurcar",
-        "body": "Encarga funcionalidades especializadas a costo, construidas sobre el núcleo abierto para permanecer en la ruta de actualizaciones."
+        "body": "Encarga funcionalidades a precio de costo. Se construyen sobre el núcleo abierto, así que sigues recibiendo actualizaciones."
       },
       "train": {
-        "title": "Capacita a tu equipo",
-        "body": "Programas formales de formación y desarrollo de capacidades para instituciones que adoptan la práctica del gemelo digital."
+        "title": "Formación",
+        "body": "Programas de formación para instituciones que empiezan a trabajar con gemelos digitales."
       }
     },
     "solutions": {
       "sectionLabel": "Soluciones",
-      "title": "Elige tu despliegue.",
-      "subtitle": "Cuatro rutas hacia el valor, todas a costo, con cualquier excedente reinvertido en la plataforma.",
+      "title": "Elige tu modo de despliegue.",
+      "subtitle": "Cuatro opciones, todas a precio de costo. Cualquier excedente se reinvierte en la plataforma.",
       "groupDeployment": "Despliegue",
       "groupDeploymentSub": "Ejecuta la plataforma en la nube que gestionamos, o autoaloja el núcleo de código abierto en tu propia infraestructura.",
       "groupSupport": "Soporte",
-      "groupSupportSub": "Co-desarrolla herramientas especializadas y capacita a tu equipo para operar y extender la plataforma.",
+      "groupSupportSub": "Herramientas a medida creadas contigo, y formación para tu equipo.",
       "managedCloud": {
         "tag": "Ruta más rápida",
         "name": "Nube gestionada (SaaS)",
         "headline": "Alojamiento soberano, listo en días.",
-        "body": "Ejecutamos la plataforma sobre infraestructura soberana de tu elección, con soporte incluido, actualizaciones automáticas y garantías de residencia de datos. Tarifas a costo, sin margen.",
+        "body": "Alojamos la plataforma en infraestructura soberana en la región que elijas. Soporte y actualizaciones incluidos. A precio de costo.",
         "feature1": "Residencia de datos bajo tu control",
         "feature2": "Soporte incluido",
         "feature3": "Actualizaciones automáticas",
@@ -231,7 +231,7 @@
         "tag": "Control total",
         "name": "Despliegue auto-gestionado",
         "headline": "Ejecuta el núcleo de código abierto en tu infraestructura.",
-        "body": "Código AGPL-3.0 completo, documentación y soporte comunitario. Mantén el control total sobre tus datos, red e integraciones.",
+        "body": "El código AGPL-3.0 completo, con documentación y soporte de la comunidad. Tus datos, tu red y tus integraciones quedan bajo tu control.",
         "feature1": "Código AGPL-3.0",
         "feature2": "Auto-alojado en tu infraestructura",
         "feature3": "Soporte comunitario",
@@ -242,7 +242,7 @@
         "tag": "Co-construcción",
         "name": "Desarrollo personalizado",
         "headline": "Herramientas especializadas, sobre el núcleo abierto.",
-        "body": "Co-desarrollamos herramientas de análisis especializadas y extensiones de la plataforma a costo. Excedente reinvertido. Donde el trabajo beneficia al común, se devuelve aguas arriba.",
+        "body": "Desarrollamos contigo herramientas de análisis y extensiones, a precio de costo. Lo que sea útil para otros se incorpora al núcleo abierto.",
         "feature1": "Trabajos a costo",
         "feature2": "Construido sobre el núcleo abierto",
         "feature3": "Permanece en la ruta de actualizaciones",
@@ -252,8 +252,8 @@
       "training": {
         "tag": "Desarrollo de capacidades",
         "name": "Formación y habilitación",
-        "headline": "Equipa a tu equipo para operar y extender.",
-        "body": "Talleres, documentación y programas de desarrollo de capacidades para instituciones que adoptan la práctica del gemelo digital. Adaptados al rol y nivel de tu equipo.",
+        "headline": "Formación para tu equipo.",
+        "body": "Talleres, documentación e incorporación, adaptados al rol y la experiencia de cada persona.",
         "feature1": "Talleres y tutoriales",
         "feature2": "Programas de onboarding",
         "feature3": "Currículo por rol",
@@ -263,34 +263,34 @@
     },
     "whyCdt": {
       "sectionLabel": "¿Por qué CDT?",
-      "title": "Construido para eliminar los obstáculos.",
+      "title": "Qué la hace diferente.",
       "noLockIn": {
         "title": "Sin bloqueo propietario",
-        "body": "La licencia AGPL-3.0 significa que siempre puedes auto-alojar, bifurcar o salir. Tu inversión en la plataforma es portable."
+        "body": "La licencia AGPL-3.0 te permite siempre autoalojar, bifurcar o irte con tus datos."
       },
       "dataSovereignty": {
         "title": "Soberanía de datos",
-        "body": "Alojamiento gestionado soberano en la región de tu elección, o auto-alojamiento totalmente en sitio. Tú decides dónde viven tus datos."
+        "body": "Alojamiento gestionado en la región que elijas, o autoalojamiento en tus propios servidores."
       },
       "costRecovery": {
         "title": "Economía a costo",
-        "body": "Somos una OSFL. Sin margen de ganancia integrado. Cualquier excedente se reinvierte en la plataforma en lugar de extraerse."
+        "body": "Somos una organización sin fines de lucro y cobramos a precio de costo. Cualquier excedente se reinvierte en la plataforma."
       },
       "multidisciplinary": {
-        "title": "Multidisciplinario por diseño",
-        "body": "Construido desde el principio para conectar BIM, GIS, investigación y operaciones. La plataforma se adapta a cómo realmente trabajan las instituciones."
+        "title": "Multidisciplinaria",
+        "body": "Diseñada para conectar BIM, SIG, investigación y operación de edificios en un solo lugar."
       }
     },
     "leadership": {
       "sectionLabel": "Equipo",
-      "title": "Dos décadas de investigación y práctica, arraigadas en la comunidad.",
-      "intro": "Collab Digital Twins es una organización sin fines de lucro independiente, creada por el equipo central de investigación del Carleton Immersive Media Studio (CIMS), el grupo de investigación cuyo trabajo ha dado forma a cómo las instituciones canadienses adoptan BIM, GIS, AR/VR, medios inmersivos, fabricación digital, narrativa digital y digitalización patrimonial desde principios de los años 2000.",
+      "title": "Dos décadas de investigación y práctica.",
+      "intro": "Collab Digital Twins es una organización independiente sin fines de lucro fundada por el equipo de investigación principal del Carleton Immersive Media Studio (CIMS), que trabaja con instituciones canadienses en BIM, SIG, RA/RV, medios inmersivos, fabricación digital, narrativa digital y digitalización del patrimonio desde principios de los años 2000.",
       "heritage": {
         "label": "Nuestra experiencia",
         "logoAlt": "Carleton Immersive Media Studio",
-        "title": "Investigación aplicada con alcance nacional y proyección internacional.",
-        "body": "Fundado en la Azrieli School of Architecture and Urbanism de la Universidad Carleton, CIMS es uno de los principales laboratorios de investigación aplicada de Canadá, en la intersección entre arquitectura, conservación del patrimonio y visualización avanzada. Su trabajo en BIM patrimonial (HBIM), fotogrametría y documentación inmersiva ha contribuido a estándares internacionales y ha formado a toda una generación de profesionales.",
-        "bodyExtra": "Durante casi dos décadas, el equipo de investigación de CIMS ha aportado innovación digital a los proyectos más significativos de Canadá, incluida la rehabilitación de Parliament Hill, en colaboración con el Consejo Nacional de Investigación, Servicios Públicos y Adquisiciones de Canadá, el Departamento de Defensa Nacional, el Senado de Canadá y Asuntos Globales Canadá, junto a grandes socios industriales. Collab Digital Twins continúa este enfoque en las tecnologías de gemelos digitales: de forma independiente, abierta y a escala.",
+        "title": "Investigación aplicada en la Universidad de Carleton.",
+        "body": "CIMS es un laboratorio de investigación aplicada de la Azrieli School of Architecture and Urbanism de la Universidad de Carleton, que trabaja entre la arquitectura, la conservación del patrimonio y la visualización. Su trabajo en HBIM, fotogrametría y documentación inmersiva ha contribuido a estándares internacionales.",
+        "bodyExtra": "Durante casi dos décadas, el equipo de CIMS ha trabajado en grandes proyectos canadienses, como la rehabilitación de Parliament Hill, con el Consejo Nacional de Investigación, Servicios Públicos y Adquisiciones de Canadá, el Departamento de Defensa Nacional, el Senado de Canadá, Asuntos Globales de Canadá y socios de la industria. Collab Digital Twins lleva ese trabajo a los gemelos digitales.",
         "cta": "Visita cims.carleton.ca"
       },
       "titles": {
@@ -304,7 +304,7 @@
     "contact": {
       "sectionLabel": "Solicitar una demo",
       "title": "Contáctanos.",
-      "description": "Cuéntanos sobre tu equipo y caso de uso. Organizaremos un recorrido a medida y trazaremos una ruta de despliegue adecuada.",
+      "description": "Cuéntanos sobre tu equipo y lo que necesitas. Organizaremos una demo y te propondremos una opción de despliegue.",
       "audienceLabel": "Tu contexto",
       "audienceAec": "Arquitectura / ingeniería",
       "audiencePublic": "Gobierno / sector público",
@@ -323,10 +323,10 @@
     },
     "footer": {
       "tagline": "construyendo conexiones digitales, juntos",
-      "description": "Infraestructura de gemelo digital multi-escala para instituciones. Desarrollada con estándares abiertos. Tarifas a costo, sin bloqueo propietario.",
-      "governance": "Corporación canadiense sin fines de lucro. Gobernada por una junta directiva. Código AGPL-3.0. Excedentes reinvertidos en la plataforma y la comunidad.",
+      "description": "Infraestructura de gemelos digitales multiescala para instituciones, basada en estándares abiertos.",
+      "governance": "Organización sin fines de lucro con junta directiva. El excedente se reinvierte en la plataforma.",
       "license": "Licenciado bajo AGPL 3.0",
-      "stewardship": "Administrado por una organización sin fines de lucro canadiense para el beneficio público a largo plazo",
+      "stewardship": "Gestionado por una organización sin fines de lucro, en beneficio público",
       "copyright": "Collab Digital Twins. Todos los derechos reservados.",
       "navigate": "Navegar",
       "navAbout": "Acerca de nosotros",
@@ -345,12 +345,12 @@
   "MaintenancePage": {
     "title": "En mantenimiento",
     "description": "La plataforma CDT está actualmente en mantenimiento programado. Estaremos de vuelta en línea en breve.",
-    "thankYou": "Gracias por su paciencia.",
-    "contactText": "¿Necesita ayuda mientras tanto? Contáctenos en"
+    "thankYou": "Gracias por tu paciencia.",
+    "contactText": "¿Necesitas ayuda mientras tanto? Contáctanos en"
   },
   "PluginsPage": {
     "eyebrow": "Sistema de plugins",
-    "title": "Su experiencia, sobre CDT.",
+    "title": "Tu experiencia, sobre CDT.",
     "subtitle": "Un plugin añade una herramienta, una capa de datos en directo o una página de datos a una instancia de CDT en funcionamiento, sin modificar el núcleo de CDT.",
     "readDocs": "Documentación",
     "gallery": {
@@ -372,8 +372,8 @@
     },
     "how": {
       "label": "Cómo funciona",
-      "title": "Añada sus propias funcionalidades sin modificar el núcleo de CDT.",
-      "body": "El núcleo de CDT se mantiene general y fiable para todas las organizaciones. El trabajo específico de cada dominio vive en plugins que cada organización crea, posee y mantiene.",
+      "title": "Añade tus propias funcionalidades sin modificar el núcleo de CDT.",
+      "body": "El núcleo de CDT se mantiene general. El trabajo propio de cada dominio va en plugins que cada organización crea y mantiene.",
       "points": {
         "core": {
           "title": "Sin cambios en el núcleo",
@@ -385,20 +385,19 @@
         },
         "enable": {
           "title": "Activación en dos niveles",
-          "body": "Un administrador añade el plugin a la organización y luego cada persona elige si se ejecuta para ella. Nada aparece solo porque llegó una actualización."
+          "body": "Un administrador añade el plugin a la organización y luego cada persona elige si se ejecuta para ella. Una actualización nunca activa un plugin por sí sola."
         },
         "standards": {
           "title": "Estándares abiertos",
-          "body": "Los plugins leen y escriben IFC, IDS, bSDD, GeoJSON, WMS, SensorThings y BCF, así que sus datos nunca quedan atados a CDT."
+          "body": "Los plugins leen y escriben IFC, IDS, bSDD, GeoJSON, WMS, SensorThings y BCF, así que tus datos nunca quedan atados a CDT."
         }
       },
       "surfacesTitle": "Qué aporta un plugin y dónde aparece en CDT",
       "openInDocs": "Abrir en la documentación"
     },
     "build": {
-      "label": "Cree el suyo",
-      "title": "Empiece con algo que ya funciona.",
-      "body": "create-cdt-plugin genera un plugin funcional a partir de unas pocas respuestas, incluidos el manifiesto, la configuración de compilación y las traducciones. La documentación también explica cómo crear un plugin con un asistente de programación con IA.",
+      "label": "Crea el tuyo",
+      "title": "Consulta nuestra documentación.",
       "firstPlugin": "Primer plugin",
       "withAi": "Crear con IA",
       "community": "Plugins de la comunidad"

@@ -39,13 +39,7 @@ export default function PluginsPageBody({ assetsUrl }: { assetsUrl: string }) {
       <section id="build" className="py-24 relative">
         <div className="container mx-auto px-4 sm:px-6">
           <div className="max-w-6xl mx-auto">
-            <SectionHeading label={t('build.label')} title={t('build.title')} body={t('build.body')} />
-            <pre
-              className="mb-8 inline-block max-w-full overflow-x-auto rounded-lg px-4 py-3 font-mono text-[0.9rem]"
-              style={{ background: 'var(--hp-mid, rgba(0,0,0,0.06))', color: 'var(--hp-on-surface)', border: '1px solid var(--hp-outline-variant, rgba(74, 61, 92, 0.18))' }}
-            >
-              npx create-cdt-plugin
-            </pre>
+            <SectionHeading label={t('build.label')} title={t('build.title')} />
             <div className="flex flex-wrap gap-3">
               <DocsButton href={`${DOCS_BASE}/create-your-first-plugin`} primary>
                 {t('build.firstPlugin')}
