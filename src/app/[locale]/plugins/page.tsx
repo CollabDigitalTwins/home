@@ -13,7 +13,6 @@ export default async function PluginsPage({ params }: Props) {
   const { locale } = await params
   setRequestLocale(locale)
   const t = await getTranslations({ locale, namespace: 'PluginsPage' })
-  const assetsUrl = process.env.NEXT_PUBLIC_MINIO_BUCKET_URL || ''
 
   return (
     <SiteChrome>
@@ -29,7 +28,7 @@ export default async function PluginsPage({ params }: Props) {
           <ArrowUpRight className="w-4 h-4" />
         </a>
       </PageHeader>
-      <PluginsPageBody assetsUrl={assetsUrl} />
+      <PluginsPageBody />
     </SiteChrome>
   )
 }

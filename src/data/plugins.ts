@@ -1,4 +1,5 @@
 import type { Language } from '@/lib/language'
+import { videoSrc } from '@/lib/videoPreview'
 
 export const PLUGIN_CATEGORIES = ['live-data', 'planning', 'facility-management', 'utilities'] as const
 
@@ -145,5 +146,4 @@ export const sortedPlugins = (locale: Language): PluginEntry[] =>
 export const pluginSourceUrl = (sourcePath: string): string =>
   `${COMMUNITY_PLUGINS_URL}/tree/main/plugins/${sourcePath}/`
 
-export const pluginVideoUrl = (assetsUrl: string, file: string): string =>
-  `${assetsUrl}/cdt-homepage/plugins/${encodeURIComponent(file)}`
+export const pluginVideoUrl = (file: string): string => videoSrc(`plugins/${file}`)

@@ -4,6 +4,7 @@ import { useRef, useState } from 'react'
 import { Maximize2, Pause, Play } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { PLUGIN_SYSTEM_VIDEO, pluginVideoUrl } from '@/data/plugins'
+import { videoPosterSrc } from '@/lib/videoPreview'
 
 const CONTROL_STYLE = {
   background: 'rgba(0, 0, 0, 0.45)',
@@ -17,7 +18,7 @@ type FullscreenVideo = HTMLVideoElement & {
   webkitRequestFullscreen?: () => Promise<void>
 }
 
-export default function PluginOverviewVideo({ assetsUrl }: { assetsUrl: string }) {
+export default function PluginOverviewVideo() {
   const t = useTranslations('PluginsPage.gallery')
   const videoRef = useRef<HTMLVideoElement>(null)
   const [isPlaying, setIsPlaying] = useState(true)
@@ -43,15 +44,15 @@ export default function PluginOverviewVideo({ assetsUrl }: { assetsUrl: string }
         <video
           ref={videoRef}
           className="absolute inset-0 w-full h-full object-cover fullscreen-contain"
+          src={pluginVideoUrl(PLUGIN_SYSTEM_VIDEO)}
+          poster={videoPosterSrc(PLUGIN_SYSTEM_VIDEO)}
           autoPlay
           muted
           loop
           playsInline
           onPlay={() => setIsPlaying(true)}
           onPause={() => setIsPlaying(false)}
-        >
-          <source src={pluginVideoUrl(assetsUrl, PLUGIN_SYSTEM_VIDEO)} type="video/mp4" />
-        </video>
+        />
         <div className="absolute bottom-2 right-2 sm:bottom-3 sm:right-3 z-10 flex gap-1.5 sm:gap-2">
           <button
             type="button"

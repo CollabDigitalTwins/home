@@ -5,10 +5,8 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, ChevronLeft, ChevronRight, Maximize2, Pause, Play } from 'lucide-react'
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
-
-interface DemosSectionProps {
-    assetsUrl: string
-}
+import VideoPoster from '@/components/ui/VideoPoster'
+import { videoPosterSrc, videoSrc, videoTeaserSrc } from '@/lib/videoPreview'
 
 type DemoKey = 'general' | 'viewers' | 'organizational' | 'open-data' | 'openBIM' | 'sensors'
 
@@ -26,10 +24,11 @@ const DEMOS: Demo[] = [
     { key: 'sensors', file: 'cdt-sensors-demo.mp4' },
 ]
 
-export default function DemosSection({ assetsUrl }: DemosSectionProps) {
+export default function DemosSection() {
     const t = useTranslations('HomePage.demos')
     const [activeIdx, setActiveIdx] = useState(0)
     const [isPlaying, setIsPlaying] = useState(true)
+    const [hoveredIdx, setHoveredIdx] = useState<number | null>(null)
     const [canScrollLeft, setCanScrollLeft] = useState(false)
     const [canScrollRight, setCanScrollRight] = useState(false)
     const videoRef = useRef<HTMLVideoElement | null>(null)
@@ -84,6 +83,17 @@ export default function DemosSection({ assetsUrl }: DemosSectionProps) {
         setIsPlaying(true)
     }
 
+    const enterFullscreen = () => {
+        const el = videoRef.current as (HTMLVideoElement & {
+            webkitEnterFullscreen?: () => void
+            webkitRequestFullscreen?: () => Promise<void>
+        }) | null
+        if (!el) return
+        if (el.requestFullscreen) void el.requestFullscreen()
+        else if (el.webkitRequestFullscreen) void el.webkitRequestFullscreen()
+        else el.webkitEnterFullscreen?.()
+    }
+
     const togglePlay = () => {
         const v = videoRef.current
         if (!v) return
@@ -94,20 +104,6 @@ export default function DemosSection({ assetsUrl }: DemosSectionProps) {
             v.pause()
             setIsPlaying(false)
         }
-    }
-
-    const enterFullscreen = () => {
-        const v = videoRef.current
-        if (!v) return
-        const el = v as HTMLVideoElement & {
-            webkitEnterFullscreen?: () => void
-            webkitRequestFullscreen?: () => Promise<void>
-            msRequestFullscreen?: () => Promise<void>
-        }
-        if (el.requestFullscreen) el.requestFullscreen()
-        else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen()
-        else if (el.webkitEnterFullscreen) el.webkitEnterFullscreen()
-        else if (el.msRequestFullscreen) el.msRequestFullscreen()
     }
 
     return (
@@ -160,18 +156,15 @@ export default function DemosSection({ assetsUrl }: DemosSectionProps) {
                                             exit={{ opacity: 0 }}
                                             transition={{ duration: 0.4 }}
                                             className="absolute inset-0 w-full h-full object-cover fullscreen-contain"
+                                            src={videoSrc(active.file)}
+                                            poster={videoPosterSrc(active.file)}
                                             autoPlay
                                             muted
                                             loop
                                             playsInline
                                             onPlay={() => setIsPlaying(true)}
                                             onPause={() => setIsPlaying(false)}
-                                        >
-                                            <source
-                                                src={`${assetsUrl}/cdt-homepage/${active.file}`}
-                                                type="video/mp4"
-                                            />
-                                        </motion.video>
+                                        />
                                     </AnimatePresence>
 
                                     <button
@@ -367,6 +360,10 @@ export default function DemosSection({ assetsUrl }: DemosSectionProps) {
                                         ref={(el) => { thumbRefs.current[i] = el }}
                                         type="button"
                                         onClick={() => goTo(i)}
+                                        onMouseEnter={() => setHoveredIdx(i)}
+                                        onMouseLeave={() => setHoveredIdx((h) => (h === i ? null : h))}
+                                        onFocus={() => setHoveredIdx(i)}
+                                        onBlur={() => setHoveredIdx((h) => (h === i ? null : h))}
                                         className="group relative rounded-lg overflow-hidden aspect-video transition-all flex-shrink-0 snap-start w-[11rem]"
                                         style={{
                                             border: isActive
@@ -375,22 +372,20 @@ export default function DemosSection({ assetsUrl }: DemosSectionProps) {
                                             opacity: isActive ? 1 : 0.7,
                                         }}
                                     >
-                                        <video
+                                        <VideoPoster
+                                            videoFile={d.file}
                                             className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
-                                            muted
-                                            loop
-                                            playsInline
-                                            preload="metadata"
-                                            onLoadedMetadata={(e) => {
-                                                const v = e.currentTarget
-                                                if (v.duration > 2) v.currentTime = 2
-                                            }}
-                                        >
-                                            <source
-                                                src={`${assetsUrl}/cdt-homepage/${d.file}#t=2`}
-                                                type="video/mp4"
+                                        />
+                                        {hoveredIdx === i && (
+                                            <video
+                                                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                                                src={videoTeaserSrc(d.file)}
+                                                autoPlay
+                                                muted
+                                                loop
+                                                playsInline
                                             />
-                                        </video>
+                                        )}
                                         <div
                                             className="absolute inset-0 transition-opacity"
                                             style={{

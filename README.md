@@ -81,13 +81,18 @@ Open <http://localhost:3000>.
 
 ---
 
+## Videos
+
+Demo videos ship with the site under `public/videos/` (plugin videos in `public/videos/plugins/`), with a still poster per video in `public/images/video-posters/` and a 12-second silent preview in `public/videos/teasers/`. Pages show the poster or preview and only fetch a full video when the visitor asks for it.
+
+To add or replace a video, run `scripts/compress-videos.sh <originals> public/videos` (needs ffmpeg) and commit the outputs. Every replaced video stays in git history, so re-cut videos sparingly; GitHub rejects files over 100 MB.
+
 ## Environment variables
 
 | Variable | Required | Notes |
 |---|---|---|
 | `EMAIL_HOST` / `EMAIL_PORT` / `EMAIL_USER` / `EMAIL_PASS` / `EMAIL_FROM` | yes (for `/api/contact`) | SMTP credentials for nodemailer. Port defaults to `465` (TLS). |
 | `CONTACT_RECIPIENT` | no | Address that receives form submissions. Defaults to `info@collabdt.org`. |
-| `MINIO_BUCKET_URL` | yes | Base URL of the public MinIO bucket that hosts `cdt-homepage/cdt-demo-home.mp4` and `home-bg.png`. Server-side only (no `NEXT_PUBLIC_` prefix) — read in `src/app/page.tsx` and passed down via props so the URL is not inlined into the client bundle. Background falls back to `public/images/homepage/home-bg.png` when unset. |
 
 ---
 
@@ -106,7 +111,7 @@ home/
   src/
     app/                       # Next.js App Router entry
       layout.tsx
-      page.tsx                 # reads MINIO_BUCKET_URL server-side, passes via props
+      page.tsx
       api/contact/route.ts     # POST handler that calls sendEmail()
       cookiepolicy/page.tsx
       privacypolicy/page.tsx
