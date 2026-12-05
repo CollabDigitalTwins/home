@@ -5,10 +5,9 @@ import { useMotionValue, useSpring } from 'framer-motion'
 
 interface Props {
   theme?: 'light' | 'dark'
-  assetsUrl?: string
 }
 
-export default function AnimatedBackground({ theme, assetsUrl = '' }: Props = {}) {
+export default function AnimatedBackground({ theme }: Props = {}) {
   const canvasRef = useRef<HTMLCanvasElement>(null)
   const mouseX = useMotionValue(0)
   const mouseY = useMotionValue(0)

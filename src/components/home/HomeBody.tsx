@@ -5,15 +5,11 @@ import CapabilitiesSection from './CapabilitiesSection'
 import DocsHeroSection from './DocsHeroSection'
 import FaqSection from './FaqSection'
 
-interface HomeBodyProps {
-  assetsUrl: string
-}
-
-export function HomeBody({ assetsUrl }: HomeBodyProps) {
+export function HomeBody() {
   return (
     <>
-      <HeroSection assetsUrl={assetsUrl} />
-      <DemosSection assetsUrl={assetsUrl} />
+      <HeroSection />
+      <DemosSection />
       <WhyCdtSection />
       <CapabilitiesSection />
       <DocsHeroSection />

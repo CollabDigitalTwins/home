@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "add-video": "node scripts/add-video.mjs",
     "check-types": "tsc --noEmit --pretty"
   },
   "dependencies": {

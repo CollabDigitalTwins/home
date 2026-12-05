@@ -1,0 +1,15 @@
+{
+  "type": "plugin",
+  "video": "../../videos-inbox/my-recording.mp4",
+  "slug": "snow-removal",
+  "category": "live-data",
+  "thumbnailTime": 8,
+  "shortName": { "En": "Snow", "Fr": "Neige", "Es": "Nieve" },
+  "name": { "En": "Snow removal tracker", "Fr": "Suivi du déneigement", "Es": "Seguimiento de la limpieza de nieve" },
+  "description": {
+    "En": "One or two sentences on what the plugin shows and what a user can do with it.",
+    "Fr": "Une ou deux phrases sur ce que montre le plugiciel et ce qu’on peut en faire.",
+    "Es": "Una o dos frases sobre lo que muestra el complemento y lo que se puede hacer con él."
+  },
+  "sourcePath": "snow-removal"
+}

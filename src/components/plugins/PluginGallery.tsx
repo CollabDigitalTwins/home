@@ -5,6 +5,8 @@ import { motion } from 'framer-motion'
 import { ArrowUpRight, ChevronLeft, ChevronRight, Code, X } from 'lucide-react'
 import { useLocale, useTranslations } from 'next-intl'
 import PluginOverviewVideo from './PluginOverviewVideo'
+import VideoPoster from '@/components/ui/VideoPoster'
+import { videoPosterSrc, videoTeaserSrc } from '@/lib/videoPreview'
 import {
   PLUGIN_CATEGORIES,
   PLUGINS_DOCS_URL,
@@ -17,7 +19,6 @@ import {
 import type { Language } from '@/lib/language'
 
 interface PluginGalleryProps {
-  assetsUrl: string
   expandedSlug: string | null
   onExpand: (slug: string | null) => void
 }
@@ -50,7 +51,7 @@ function usePageSize(): number {
   return columns * MAX_ROWS
 }
 
-export default function PluginGallery({ assetsUrl, expandedSlug, onExpand }: PluginGalleryProps) {
+export default function PluginGallery({ expandedSlug, onExpand }: PluginGalleryProps) {
   const t = useTranslations('PluginsPage')
   const locale = useLocale() as Language
   const [filter, setFilter] = useState<CategoryFilter>('all')
@@ -86,7 +87,7 @@ export default function PluginGallery({ assetsUrl, expandedSlug, onExpand }: Plu
     <section id="gallery" className="pb-24 relative" style={{ background: 'var(--hp-surface)' }}>
       <div className="container mx-auto px-4 sm:px-6">
         <div className="max-w-6xl mx-auto space-y-10">
-          <PluginOverviewVideo assetsUrl={assetsUrl} />
+          <PluginOverviewVideo />
 
           <div className="space-y-5">
             <div className="flex flex-wrap items-end justify-between gap-4">
@@ -124,7 +125,6 @@ export default function PluginGallery({ assetsUrl, expandedSlug, onExpand }: Plu
                 <PluginTile
                   key={`${plugin.slug}-${plugins.indexOf(plugin)}`}
                   plugin={plugin}
-                  assetsUrl={assetsUrl}
                   expanded={plugin.slug === expandedSlug}
                   canHover={canHover}
                   onToggle={() => onExpand(plugin.slug === expandedSlug ? null : plugin.slug)}
@@ -217,48 +217,41 @@ function FilterChip({ active, onClick, children }: { active: boolean; onClick: (
 
 interface PluginTileProps {
   plugin: PluginEntry
-  assetsUrl: string
   expanded: boolean
   canHover: boolean
   onToggle: () => void
 }
 
-function PluginTile({ plugin, assetsUrl, expanded, canHover, onToggle }: PluginTileProps) {
+function PluginTile({ plugin, expanded, canHover, onToggle }: PluginTileProps) {
   const t = useTranslations('PluginsPage')
   const locale = useLocale() as Language
   const tileRef = useRef<HTMLElement>(null)
   const videoRef = useRef<HTMLVideoElement>(null)
   const [hovering, setHovering] = useState(false)
   const name = plugin.name[locale]
-  const src = pluginVideoUrl(assetsUrl, plugin.video)
+  const src = pluginVideoUrl(plugin.video)
 
   useEffect(() => {
-    const v = videoRef.current
-    if (!v) return
     if (!expanded) {
-      v.pause()
-      v.currentTime = plugin.thumbnailTime
       setHovering(false)
       return
     }
-    v.currentTime = 0
-    v.play().catch(() => undefined)
+    const v = videoRef.current
+    if (v) {
+      v.currentTime = 0
+      v.play().catch(() => undefined)
+    }
     tileRef.current?.scrollIntoView({ behavior: 'smooth', block: 'center' })
-  }, [expanded, plugin.thumbnailTime])
+  }, [expanded])
 
   const startPreview = () => {
     if (!canHover || expanded) return
     setHovering(true)
-    videoRef.current?.play().catch(() => undefined)
   }
 
   const stopPreview = () => {
     if (expanded) return
     setHovering(false)
-    const v = videoRef.current
-    if (!v) return
-    v.pause()
-    v.currentTime = plugin.thumbnailTime
   }
 
   const showName = expanded ? false : hovering || !canHover
@@ -279,21 +272,25 @@ function PluginTile({ plugin, assetsUrl, expanded, canHover, onToggle }: PluginT
           onMouseEnter={startPreview}
           onMouseLeave={stopPreview}
         >
-            <video
-              ref={videoRef}
-              className={`absolute inset-0 w-full h-full transition-transform duration-500 ${expanded ? 'object-contain' : 'object-cover group-hover:scale-[1.03]'}`}
-              muted={!expanded}
-              loop
-              playsInline
-              controls={expanded}
-              preload="metadata"
-              onLoadedMetadata={(e) => {
-                const v = e.currentTarget
-                if (v.paused && v.duration > plugin.thumbnailTime) v.currentTime = plugin.thumbnailTime
-              }}
-            >
-              <source src={`${src}#t=${plugin.thumbnailTime}`} type="video/mp4" />
-            </video>
+            {expanded || hovering ? (
+              <video
+                key={expanded ? 'full' : 'teaser'}
+                ref={videoRef}
+                src={expanded ? src : videoTeaserSrc(plugin.video)}
+                className={`absolute inset-0 w-full h-full transition-transform duration-500 ${expanded ? 'object-contain' : 'object-cover group-hover:scale-[1.03]'}`}
+                muted={!expanded}
+                loop={!expanded}
+                autoPlay
+                playsInline
+                controls={expanded}
+                poster={videoPosterSrc(plugin.video)}
+              />
+            ) : (
+              <VideoPoster
+                videoFile={plugin.video}
+                className="absolute inset-0 w-full h-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+              />
+            )}
             {!expanded && (
               <button
                 type="button"

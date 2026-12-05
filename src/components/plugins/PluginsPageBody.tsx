@@ -12,7 +12,7 @@ const DOCS_BASE = 'https://docs.collabdt.org/docs/plugins'
 
 const isPluginSlug = (slug: string) => PLUGINS.some((p) => p.slug === slug)
 
-export default function PluginsPageBody({ assetsUrl }: { assetsUrl: string }) {
+export default function PluginsPageBody() {
   const t = useTranslations('PluginsPage')
   const [expandedSlug, setExpandedSlug] = useState<string | null>(null)
 
@@ -32,7 +32,7 @@ export default function PluginsPageBody({ assetsUrl }: { assetsUrl: string }) {
 
   return (
     <>
-      <PluginGallery assetsUrl={assetsUrl} expandedSlug={expandedSlug} onExpand={expand} />
+      <PluginGallery expandedSlug={expandedSlug} onExpand={expand} />
 
       <PluginSystemIntro />
 

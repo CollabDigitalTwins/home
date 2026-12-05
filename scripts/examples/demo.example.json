@@ -1,0 +1,12 @@
+{
+  "type": "demo",
+  "video": "../../videos-inbox/my-recording.mp4",
+  "key": "digital-twin-tour",
+  "thumbnailTime": 5,
+  "title": { "En": "Digital twin tour", "Fr": "Visite du jumeau numérique", "Es": "Recorrido por el gemelo digital" },
+  "body": {
+    "En": "One or two sentences shown beside the video.",
+    "Fr": "Une ou deux phrases affichées à côté de la vidéo.",
+    "Es": "Una o dos frases que se muestran junto al video."
+  }
+}

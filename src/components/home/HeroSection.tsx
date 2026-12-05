@@ -20,11 +20,7 @@ const MAP_STYLE =
 const DESKTOP_GLOBE_SIZE = 'min(100% + clamp(0px, (100vw - 1400px) * 0.12, 40px), 85vh)'
 const MOBILE_GLOBE_SIZE = '100dvh'
 
-interface HeroSectionProps {
-  assetsUrl: string
-}
-
-export default function HeroSection({ assetsUrl }: HeroSectionProps) {
+export default function HeroSection() {
   const tHero = useTranslations('HomePage.hero')
   const tGh = useTranslations('HomePage.githubRelease')
   const handlePlatformClick = usePlatformLink()
@@ -64,7 +60,7 @@ export default function HeroSection({ assetsUrl }: HeroSectionProps) {
       className="relative min-h-screen flex items-center justify-center overflow-hidden pt-24 pb-16"
       style={{ background: 'var(--hp-surface)' }}
     >
-      <AnimatedBackground assetsUrl={assetsUrl} />
+      <AnimatedBackground />
 
       {/* Mobile-only: the globe as a dimmed, non-interactive backdrop. Sits
           behind the content (z-0 < the container's z-10) and lets touches pass
