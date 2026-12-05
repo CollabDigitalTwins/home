@@ -6,23 +6,8 @@ import { ArrowRight, ChevronLeft, ChevronRight, Maximize2, Pause, Play } from 'l
 import { useTranslations } from 'next-intl'
 import { Link } from '@/i18n/navigation'
 import VideoPoster from '@/components/ui/VideoPoster'
+import { DEMOS } from '@/data/demos'
 import { videoPosterSrc, videoSrc, videoTeaserSrc } from '@/lib/videoPreview'
-
-type DemoKey = 'general' | 'viewers' | 'organizational' | 'open-data' | 'openBIM' | 'sensors'
-
-interface Demo {
-    key: DemoKey
-    file: string
-}
-
-const DEMOS: Demo[] = [
-    { key: 'general', file: 'cdt-demo-home.mp4' },
-    { key: 'viewers', file: 'cdt-viewers.mp4' },
-    { key: 'organizational', file: 'cdt-organizational_data.mp4' },
-    { key: 'open-data', file: 'cdt-open_data.mp4' },
-    { key: 'openBIM', file: 'cdt-openBIM.mp4' },
-    { key: 'sensors', file: 'cdt-sensors-demo.mp4' },
-]
 
 export default function DemosSection() {
     const t = useTranslations('HomePage.demos')

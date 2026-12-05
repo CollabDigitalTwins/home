@@ -13,7 +13,7 @@ export interface PluginEntry {
   /** Tile label in the gallery; keep it to one or two words. */
   shortName: Localized
   description: Localized
-  /** File name under `cdt-homepage/plugins/` in MinIO. Spaces are fine; URLs are encoded. */
+  /** File name under `public/videos/plugins/`. Spaces are fine; URLs are encoded. */
   video: string
   /** Second of the video used as the gallery thumbnail. */
   thumbnailTime: number

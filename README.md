@@ -78,14 +78,89 @@ Open <http://localhost:3000>.
 | `npm run start` | Serve the production build. |
 | `npm run lint` | Next.js / ESLint check. |
 | `npm run check-types` | TypeScript no-emit type check. |
+| `npm run add-video -- <spec.json>` | Compress a new demo video and add it to the gallery (see [Videos](#videos)). |
 
 ---
 
 ## Videos
 
-Demo videos ship with the site under `public/videos/` (plugin videos in `public/videos/plugins/`), with a still poster per video in `public/images/video-posters/` and a 12-second silent preview in `public/videos/teasers/`. Pages show the poster or preview and only fetch a full video when the visitor asks for it.
+The homepage demos and the plugin gallery play videos that ship with the site; nothing is loaded from object storage.
 
-To add or replace a video, run `scripts/compress-videos.sh <originals> public/videos` (needs ffmpeg) and commit the outputs. Every replaced video stays in git history, so re-cut videos sparingly; GitHub rejects files over 100 MB.
+| What | Where |
+|---|---|
+| Homepage demos | `public/videos/`, listed in `src/data/demos.ts`, text in `src/i18n/messages/*.json` under `HomePage.demos` |
+| Plugin demos | `public/videos/plugins/`, listed with their text in `src/data/plugins.ts` |
+| Poster (still frame) per video | `public/images/video-posters/` |
+| 12-second silent hover preview | `public/videos/teasers/` |
+
+The two main videos (homepage overview and plugins overview) autoplay muted. Thumbnails show the poster, play the
+preview on hover, and play the full video on click.
+
+### Adding a demo or a plugin demo
+
+One command compresses the video, makes its poster and preview, and registers it in the gallery.
+
+**One-time setup**
+
+- ffmpeg: `winget install Gyan.FFmpeg` (Windows) or `brew install ffmpeg` (macOS), then open a new terminal.
+- On Windows, Git Bash must be installed (it ships with Git for Windows).
+
+**Steps**
+
+1. Put the raw recording in `videos-inbox/` at the repo root. The folder is git-ignored, so originals never get committed.
+2. Copy an example spec next to it and fill it in:
+   - plugin demo: `scripts/examples/plugin.example.json`
+   - homepage demo: `scripts/examples/demo.example.json`
+3. Check the spec without writing anything:
+   ```bash
+   npm run add-video -- videos-inbox/my-plugin.json --dry-run
+   ```
+4. Run it for real:
+   ```bash
+   npm run add-video -- videos-inbox/my-plugin.json
+   ```
+5. `npm run dev`, open the page and check the poster, the hover preview and the full video.
+6. Commit the new files in `public/` and the changes in `src/`.
+
+**Spec fields**
+
+| Field | For | Required | Notes |
+|---|---|---|---|
+| `type` | both | yes | `"plugin"` or `"demo"` |
+| `video` | both | yes | Path to the recording, relative to the spec file. Any format ffmpeg reads (`.mp4`, `.mov`, `.mkv`). |
+| `slug` | plugin | yes | Letters, digits and dashes. Used in the page URL (`/plugins#slug`) and must be unique. |
+| `key` | demo | yes | Letters, digits and dashes. Unique among the homepage demos. |
+| `category` | plugin | yes | One of `PLUGIN_CATEGORIES` in `src/data/plugins.ts` (`live-data`, `planning`, `facility-management`, `utilities`). |
+| `name`, `shortName`, `description` | plugin | yes | `{ "En", "Fr", "Es" }`. `shortName` is the tile label: one or two words. |
+| `title`, `body` | demo | yes | `{ "En", "Fr", "Es" }`, shown beside the video. |
+| `thumbnailTime` | both | no | Second used for the poster and where the preview starts. Default `2`. |
+| `fileName` | both | no | Defaults to `cdt-ps-<slug>.mp4` (plugin) or `cdt-<key>.mp4` (demo). |
+| `sourcePath` | plugin | no | Folder under `plugins/` in the public plugins repo, to link the source. |
+
+All three languages are required, so a new entry never shows up untranslated.
+
+**What the script does**
+
+- Refuses to run if the spec is incomplete, the slug or key already exists, the category is unknown, or
+  `thumbnailTime` is past the end of the video. Nothing is written in that case.
+- Compresses to 720p, at most 30 fps, H.264 (CRF 27, `veryslow`) with the index at the front of the file, and drops
+  the audio track when it is silent. Screen recordings typically shrink 5–20×.
+- Writes the poster and the 12-second preview at `thumbnailTime`.
+- Adds the entry to `src/data/plugins.ts`, or to `src/data/demos.ts` plus the three messages files.
+
+The compression alone is also available for a whole folder: `scripts/compress-videos.sh <in-dir> <out-dir>`.
+
+### Replacing or removing a video
+
+- **Replace:** delete the old `.mp4`, its poster and its preview from `public/`, then run
+  `scripts/compress-videos.sh` on the new recording with the same file name. The entry in `src/data` stays as is.
+- **Remove:** delete those three files and the entry in `src/data` (and, for a demo, its `HomePage.demos.<key>` text in each
+  messages file).
+
+### Size limits
+
+GitHub rejects files over 100 MB and GitHub Pages sites over 1 GB, and every replaced video stays in git history. Keep
+videos short, and re-cut them sparingly.
 
 ## Environment variables
 
