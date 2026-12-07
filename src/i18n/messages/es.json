@@ -411,6 +411,10 @@
         "name": "Planificación",
         "body": "Datos de la ciudad y de los activos al servicio de las decisiones, desde permisos hasta escenarios hipotéticos."
       },
+      "simulations": {
+        "name": "Simulaciones",
+        "body": "Escenarios representados en el gemelo: inundaciones, apagones, vertidos y emergencias."
+      },
       "facility-management": {
         "name": "Gestión de instalaciones",
         "body": "La operación diaria de los edificios: espacios, activos y mantenimiento."

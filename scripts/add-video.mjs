@@ -86,18 +86,30 @@ function validate(spec) {
   else if (existsSync(join(outDir, file))) problems.push(`public/videos already has ${file}; pick another "${idField}" or "fileName"`)
 
   const thumbnailTime = spec.thumbnailTime ?? 2
+  const trimEnd = spec.trimEnd
   let duration = null
   if (!existsSync(spec.video)) problems.push(`video not found: ${spec.video}`)
   else if ((duration = probeDuration(spec.video)) === null) problems.push(`ffprobe could not read ${spec.video}`)
-  else if (typeof thumbnailTime !== 'number' || thumbnailTime < 0 || thumbnailTime >= duration) {
-    problems.push(`"thumbnailTime" must be a number of seconds below the video length (${duration.toFixed(1)}s)`)
+  else {
+    if (trimEnd !== undefined && (typeof trimEnd !== 'number' || trimEnd <= 0 || trimEnd > duration)) {
+      problems.push(`"trimEnd" must be a number of seconds up to the video length (${duration.toFixed(1)}s)`)
+    } else if (trimEnd !== undefined) duration = trimEnd
+    if (typeof thumbnailTime !== 'number' || thumbnailTime < 0 || thumbnailTime >= duration) {
+      problems.push(`"thumbnailTime" must be a number of seconds below the video length (${duration.toFixed(1)}s)`)
+    }
   }
 
   if (spec.type === 'plugin') checkPlugin(spec, id, problems)
   else checkDemo(spec, id, problems)
 
   if (problems.length > 0) fail(`the spec has ${problems.length} problem(s):\n  - ${problems.join('\n  - ')}`)
-  return { id, file, outDir, thumbnailTime, duration }
+  return { id, file, outDir, thumbnailTime, duration, trimEnd }
+}
+
+function stageSource(video, trimEnd, dest) {
+  if (trimEnd === undefined) return copyFileSync(video, dest)
+  const run = spawnSync(FFMPEG, ['-hide_banner', '-loglevel', 'error', '-y', '-i', video, '-t', String(trimEnd), '-map', '0', '-c', 'copy', dest], { stdio: 'inherit' })
+  if (run.error || run.status !== 0) fail(`could not trim ${video} to ${trimEnd}s`)
 }
 
 function compress(spec, plan) {
@@ -105,7 +117,7 @@ function compress(spec, plan) {
   try {
     const inDir = join(work, 'in')
     mkdirSync(inDir)
-    copyFileSync(spec.video, join(inDir, plan.file))
+    stageSource(spec.video, plan.trimEnd, join(inDir, plan.file))
     const times = join(work, 'times.txt')
     writeFileSync(times, `${plan.file} ${plan.thumbnailTime}\n`)
 
@@ -174,7 +186,7 @@ function main() {
   const plan = validate(spec)
 
   console.log(`${spec.type} "${plan.id}": ${spec.video}`)
-  console.log(`  -> ${posix(join(plan.outDir, plan.file)).replace(posix(ROOT) + '/', '')} (${plan.duration.toFixed(1)}s, poster at ${plan.thumbnailTime}s)`)
+  console.log(`  -> ${posix(join(plan.outDir, plan.file)).replace(posix(ROOT) + '/', '')} (${plan.duration.toFixed(1)}s${plan.trimEnd === undefined ? '' : ', trimmed'}, poster at ${plan.thumbnailTime}s)`)
   if (dryRun) {
     console.log('Dry run: spec is valid, nothing was written.')
     return

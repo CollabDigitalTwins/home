@@ -1,7 +1,7 @@
 import type { Language } from '@/lib/language'
 import { videoSrc } from '@/lib/videoPreview'
 
-export const PLUGIN_CATEGORIES = ['live-data', 'planning', 'facility-management', 'utilities'] as const
+export const PLUGIN_CATEGORIES = ['live-data', 'planning', 'simulations', 'facility-management', 'utilities'] as const
 
 export type PluginCategory = (typeof PLUGIN_CATEGORIES)[number]
 
@@ -106,7 +106,7 @@ export const PLUGINS: PluginEntry[] = [
     },
     video: 'cdt-ps-flooding.mp4',
     thumbnailTime: 60,
-    category: 'planning',
+    category: 'simulations',
   },
   {
     slug: 'electric-grid',
@@ -119,7 +119,7 @@ export const PLUGINS: PluginEntry[] = [
     },
     video: 'cdt-ps-electric grid.mp4',
     thumbnailTime: 7,
-    category: 'planning',
+    category: 'simulations',
   },
   {
     slug: 'tabletop',
@@ -132,7 +132,34 @@ export const PLUGINS: PluginEntry[] = [
     },
     video: 'cdt-ps-tabletop.mp4',
     thumbnailTime: 66,
-    category: 'planning',
+    category: 'simulations',
+  },
+  {
+    slug: 'hbim-photomesh',
+    shortName: { En: 'HBIM', Fr: 'HBIM', Es: 'HBIM' },
+    name: { En: 'HBIM and photomesh: damage assessment', Fr: 'HBIM et photomaillage : évaluation des dommages', Es: 'HBIM y fotomalla: evaluación de daños' },
+    description: {
+      En: 'A heritage scan and a light IFC model of its damaged stones in one web scene: the scan gives the shape and the look, the model gives the data. Click a stone on the horseshoe staircase at Fontainebleau to see its damage type, recorded against a standard stone-damage glossary.',
+      Fr: 'Le relevé d’un bâtiment patrimonial et un modèle IFC léger de ses pierres endommagées dans une même scène web : le relevé donne la forme et l’aspect, le modèle donne les données. Cliquez sur une pierre de l’escalier en fer à cheval de Fontainebleau pour voir son type de dommage, classé selon un glossaire normalisé des altérations de la pierre.',
+      Es: 'El escaneo de un edificio patrimonial y un modelo IFC ligero de sus piedras dañadas en una misma escena web: el escaneo aporta la forma y el aspecto, el modelo aporta los datos. Haz clic en una piedra de la escalera de herradura de Fontainebleau para ver su tipo de daño, clasificado según un glosario normalizado de deterioros de la piedra.',
+    },
+    video: 'cdt-ps-hbim-photomesh.mp4',
+    thumbnailTime: 26,
+    category: 'facility-management',
+    sourcePath: 'hbim-photomesh',
+  },
+  {
+    slug: 'ballast-water',
+    shortName: { En: 'Ballast water', Fr: 'Eaux de ballast', Es: 'Agua de lastre' },
+    name: { En: 'Ballast water: invasive species early warning', Fr: 'Eaux de ballast : alerte précoce aux espèces envahissantes', Es: 'Agua de lastre: alerta temprana de especies invasoras' },
+    description: {
+      En: 'Simulates a ship releasing ballast water in a harbour: where the water drifts, which monitoring stations detect an invasive species, and when an alert goes out. One outbreak can cost millions to contain, and early detection is cheaper and works better. Inspectors, researchers and other users each get the view of the data they need.',
+      Fr: 'Simule le rejet des eaux de ballast d’un navire dans un port : où l’eau dérive, quelles stations de surveillance détectent une espèce envahissante et quand une alerte est lancée. Une seule invasion peut coûter des millions à contenir, et la détecter tôt coûte moins cher et donne de meilleurs résultats. Inspecteurs, chercheurs et autres utilisateurs ont chacun la vue des données dont ils ont besoin.',
+      Es: 'Simula la descarga de agua de lastre de un barco en un puerto: hacia dónde deriva el agua, qué estaciones de monitoreo detectan una especie invasora y cuándo se lanza una alerta. Un solo brote puede costar millones de controlar, y detectarlo a tiempo cuesta menos y da mejores resultados. Inspectores, investigadores y otros usuarios tienen cada uno la vista de los datos que necesitan.',
+    },
+    video: 'cdt-ps-ballast-water.mp4',
+    thumbnailTime: 45,
+    category: 'simulations',
   },
 ]
 
