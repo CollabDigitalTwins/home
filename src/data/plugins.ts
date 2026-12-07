@@ -54,6 +54,7 @@ export const PLUGINS: PluginEntry[] = [
     video: 'cdt-ps-airplanes.mp4',
     thumbnailTime: 11,
     category: 'live-data',
+    sourcePath: 'live-data/live-flights',
   },
   {
     slug: 'oc-transpo',
@@ -146,7 +147,6 @@ export const PLUGINS: PluginEntry[] = [
     video: 'cdt-ps-hbim-photomesh.mp4',
     thumbnailTime: 26,
     category: 'facility-management',
-    sourcePath: 'hbim-photomesh',
   },
   {
     slug: 'ballast-water',
