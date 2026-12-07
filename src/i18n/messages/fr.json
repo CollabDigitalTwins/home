@@ -411,6 +411,10 @@
         "name": "Planification",
         "body": "Les données de la ville et des actifs au service des décisions, des permis aux scénarios prospectifs."
       },
+      "simulations": {
+        "name": "Simulations",
+        "body": "Des scénarios joués sur le jumeau : inondations, pannes, déversements et urgences."
+      },
       "facility-management": {
         "name": "Gestion des installations",
         "body": "L’exploitation courante des bâtiments : espaces, actifs et entretien."

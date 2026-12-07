@@ -130,10 +130,11 @@ One command compresses the video, makes its poster and preview, and registers it
 | `video` | both | yes | Path to the recording, relative to the spec file. Any format ffmpeg reads (`.mp4`, `.mov`, `.mkv`). |
 | `slug` | plugin | yes | Letters, digits and dashes. Used in the page URL (`/plugins#slug`) and must be unique. |
 | `key` | demo | yes | Letters, digits and dashes. Unique among the homepage demos. |
-| `category` | plugin | yes | One of `PLUGIN_CATEGORIES` in `src/data/plugins.ts` (`live-data`, `planning`, `facility-management`, `utilities`). |
+| `category` | plugin | yes | One of `PLUGIN_CATEGORIES` in `src/data/plugins.ts` (`live-data`, `planning`, `simulations`, `facility-management`, `utilities`). |
 | `name`, `shortName`, `description` | plugin | yes | `{ "En", "Fr", "Es" }`. `shortName` is the tile label: one or two words. |
 | `title`, `body` | demo | yes | `{ "En", "Fr", "Es" }`, shown beside the video. |
 | `thumbnailTime` | both | no | Second used for the poster and where the preview starts. Default `2`. |
+| `trimEnd` | both | no | Second where the video ends; anything after it is cut. Omit to keep the whole recording. `thumbnailTime` must fall before it. |
 | `fileName` | both | no | Defaults to `cdt-ps-<slug>.mp4` (plugin) or `cdt-<key>.mp4` (demo). |
 | `sourcePath` | plugin | no | Folder under `plugins/` in the public plugins repo, to link the source. |
 
@@ -142,8 +143,8 @@ All three languages are required, so a new entry never shows up untranslated.
 **What the script does**
 
 - Refuses to run if the spec is incomplete, the slug or key already exists, the category is unknown, or
-  `thumbnailTime` is past the end of the video. Nothing is written in that case.
-- Compresses to 720p, at most 30 fps, H.264 (CRF 27, `veryslow`) with the index at the front of the file, and drops
+  `thumbnailTime` or `trimEnd` is past the end of the video. Nothing is written in that case.
+- Cuts the recording at `trimEnd` when it is set, then compresses to 720p, at most 30 fps, H.264 (CRF 27, `veryslow`) with the index at the front of the file, and drops
   the audio track when it is silent. Screen recordings typically shrink 5–20×.
 - Writes the poster and the 12-second preview at `thumbnailTime`.
 - Adds the entry to `src/data/plugins.ts`, or to `src/data/demos.ts` plus the three messages files.

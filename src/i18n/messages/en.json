@@ -411,6 +411,10 @@
         "name": "Planning",
         "body": "City and asset data for decisions, from permits to what-if scenarios."
       },
+      "simulations": {
+        "name": "Simulations",
+        "body": "Scenarios played out on the twin: floods, outages, spills and emergencies."
+      },
       "facility-management": {
         "name": "Facility management",
         "body": "Running buildings day to day: spaces, assets and maintenance."

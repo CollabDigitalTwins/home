@@ -1,7 +1,7 @@
 import type { Language } from '@/lib/language'
 import { videoSrc } from '@/lib/videoPreview'
 
-export const PLUGIN_CATEGORIES = ['live-data', 'planning', 'facility-management', 'utilities'] as const
+export const PLUGIN_CATEGORIES = ['live-data', 'planning', 'simulations', 'facility-management', 'utilities'] as const
 
 export type PluginCategory = (typeof PLUGIN_CATEGORIES)[number]
 
@@ -106,7 +106,7 @@ export const PLUGINS: PluginEntry[] = [
     },
     video: 'cdt-ps-flooding.mp4',
     thumbnailTime: 60,
-    category: 'planning',
+    category: 'simulations',
   },
   {
     slug: 'electric-grid',
@@ -119,7 +119,7 @@ export const PLUGINS: PluginEntry[] = [
     },
     video: 'cdt-ps-electric grid.mp4',
     thumbnailTime: 7,
-    category: 'planning',
+    category: 'simulations',
   },
   {
     slug: 'tabletop',
@@ -132,7 +132,7 @@ export const PLUGINS: PluginEntry[] = [
     },
     video: 'cdt-ps-tabletop.mp4',
     thumbnailTime: 66,
-    category: 'planning',
+    category: 'simulations',
   },
   {
     slug: 'hbim-photomesh',
