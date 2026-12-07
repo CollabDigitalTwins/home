@@ -54,7 +54,7 @@ export const PLUGINS: PluginEntry[] = [
     video: 'cdt-ps-airplanes.mp4',
     thumbnailTime: 11,
     category: 'live-data',
-    sourcePath: 'live-data/live-flights',
+    sourcePath: 'live-data/airplanes',
   },
   {
     slug: 'oc-transpo',
