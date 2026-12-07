@@ -134,6 +134,20 @@ export const PLUGINS: PluginEntry[] = [
     thumbnailTime: 66,
     category: 'planning',
   },
+  {
+    slug: 'hbim-photomesh',
+    shortName: { En: 'HBIM', Fr: 'HBIM', Es: 'HBIM' },
+    name: { En: 'HBIM and photomesh: damage assessment', Fr: 'HBIM et photomaillage : évaluation des dommages', Es: 'HBIM y fotomalla: evaluación de daños' },
+    description: {
+      En: 'A heritage scan and a light IFC model of its damaged stones in one web scene: the scan gives the shape and the look, the model gives the data. Click a stone on the horseshoe staircase at Fontainebleau to see its damage type, recorded against a standard stone-damage glossary.',
+      Fr: 'Le relevé d’un bâtiment patrimonial et un modèle IFC léger de ses pierres endommagées dans une même scène web : le relevé donne la forme et l’aspect, le modèle donne les données. Cliquez sur une pierre de l’escalier en fer à cheval de Fontainebleau pour voir son type de dommage, classé selon un glossaire normalisé des altérations de la pierre.',
+      Es: 'El escaneo de un edificio patrimonial y un modelo IFC ligero de sus piedras dañadas en una misma escena web: el escaneo aporta la forma y el aspecto, el modelo aporta los datos. Haz clic en una piedra de la escalera de herradura de Fontainebleau para ver su tipo de daño, clasificado según un glosario normalizado de deterioros de la piedra.',
+    },
+    video: 'cdt-ps-hbim-photomesh.mp4',
+    thumbnailTime: 26,
+    category: 'facility-management',
+    sourcePath: 'hbim-photomesh',
+  },
 ]
 
 const categoryOrder = (p: PluginEntry) => PLUGIN_CATEGORIES.indexOf(p.category)
